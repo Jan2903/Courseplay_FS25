@@ -8,27 +8,35 @@ on:
         paths:
             - "**/ISSUE_TEMPLATE/**"
             - "**/update-templates/**"
+            - ".github/workflows/templates-update.yml"
     # Allows you to run this workflow manually from the Actions tab
     workflow_dispatch:
 
+permissions:
+    contents: write
+
+# Shared with the translations workflow: both commit to the same branch.
+concurrency:
+    group: auto-commit-${{ github.ref }}
+    cancel-in-progress: false
 
 # The list of jobs this workflow executes
 jobs:
     # Updates the translations
     update_templates:
         name: Update templates
-        runs-on: ubuntu-latest
+        runs-on: ubuntu-24.04
         steps:
             - name: Checkout repository
-              uses: actions/checkout@v3
+              uses: actions/checkout@v7
               with:
                   repository: ${{ github.event.pull_request.head.repo.full_name }}
                   ref: ${{ github.event.pull_request.head.ref }}
                   fetch-depth: 0
             - name: Setup python
-              uses: actions/setup-python@v4
+              uses: actions/setup-python@v7
               with:
-                  python-version: '3.11.8' # Version range or exact version of a Python version to use, using SemVer's version range syntax
+                  python-version: '3.x' # Version range or exact version of a Python version to use, using SemVer's version range syntax
                   architecture: 'x64' # optional x64 or x86. Defaults to x64 if not specified
             - name:
               run: |
@@ -36,6 +44,6 @@ jobs:
                 python .github/scripts/update-templates/updateTemplates.py
 
             - name: Commit files
-              uses: stefanzweifel/git-auto-commit-action@v4
+              uses: stefanzweifel/git-auto-commit-action@v7
               with:
-                commit_message: Updated github templates    
+                commit_message: Updated github templates

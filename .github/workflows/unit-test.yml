@@ -17,12 +17,12 @@ on:
 # The list of jobs this workflow executes
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
       - name: Setup Lua
-        uses: leafo/gh-actions-lua@v10
+        uses: leafo/gh-actions-lua@v13
         with:
           # because atan2 is deprecated in 5.3
           luaVersion: "5.2.4"
@@ -49,7 +49,6 @@ jobs:
           lua SliderTest.lua
           lua RowPatternTest.lua
           lua RowTest.lua
-          lua SliderTest.lua
           lua TransformTest.lua
           lua VertexTest.lua
           lua WrapAroundIndexTest.lua
