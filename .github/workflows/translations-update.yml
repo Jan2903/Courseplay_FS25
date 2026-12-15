@@ -34,6 +34,7 @@ jobs:
     update_translations:
         name: Update translations
         runs-on: ubuntu-24.04
+        timeout-minutes: 10
         outputs:
             files: ${{ steps.changedFiles.outputs.all_changed_files }}
         steps:
@@ -57,12 +58,6 @@ jobs:
               with:
                 commit_message: Updated translations
             ########  Gets all changed files to determine the contributors
-            - name: Checkout repository
-              uses: actions/checkout@v7
-              with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.event.pull_request.head.ref }}
-                  fetch-depth: 0
             - name: Setup node
               uses: actions/setup-node@v7
               with:
@@ -88,6 +83,7 @@ jobs:
     update_contributors:
         name: Update contributors
         runs-on: ubuntu-24.04
+        timeout-minutes: 10
         needs: [update_translations]
         steps:
           - name: Checkout repository

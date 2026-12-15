@@ -14,10 +14,15 @@ on:
       - '**.lua'
   workflow_dispatch:
 
+concurrency:
+  group: unit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 # The list of jobs this workflow executes
 jobs:
   test:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7

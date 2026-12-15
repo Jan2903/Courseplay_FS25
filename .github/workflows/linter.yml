@@ -21,6 +21,10 @@ on:
       - '**.xml'
   workflow_dispatch:
 
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
 ###############
 # Set the Job #
 ###############
@@ -30,6 +34,7 @@ jobs:
     name: Lint Code Base
     # Set the agent to run on
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
 
     ############################################
     # Grant status permission for MULTI_STATUS #
