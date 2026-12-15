@@ -26,7 +26,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
-      - name: Setup Lua
+      - name: Set up Lua
         uses: leafo/gh-actions-lua@v13
         with:
           # because atan2 is deprecated in 5.3
