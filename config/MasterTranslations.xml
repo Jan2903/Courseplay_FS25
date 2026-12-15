@@ -12,7 +12,7 @@
 	<Category name="These translations are automatically reformated on a github push."/>
 	<Category name="basic">
 		<Translation name="CP_activated">
-			<Text language="de"><![CDATA[aktiviert]]></Text>
+			<Text language="de"><![CDATA[aktiviert test]]></Text>
 			<Text language="en"><![CDATA[activated]]></Text>
 		</Translation>
 		<Translation name="CP_deactivated">
