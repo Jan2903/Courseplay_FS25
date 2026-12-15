@@ -1,28 +1,53 @@
 name: Build Release
+
 on:
   push:
     branches:
       - main
+    paths:
+      - modDesc.xml
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Automatic releases only from the canonical repository or our test fork.
+    # Forks may also create a release manually for testing.
+    if: github.repository == 'Courseplay/Courseplay_FS25' || github.repository == 'Jan2903/Courseplay_FS25' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@v7
       - name: Build Release Zip
-        uses: thedoctor0/zip-release@0.7.5
-        with:
-          type: 'zip'
-          filename: 'FS25_Courseplay.zip'
-          exclusions: '*.git* *.editorconfig *README* *LICENSE* test/* *.bat scripts/*.bat *.md Contributors.md'
+        run: |
+          git archive --format=zip --output="$RUNNER_TEMP/FS25_Courseplay.zip" HEAD . \
+            ':(exclude).github' \
+            ':(exclude).editorconfig' \
+            ':(exclude).gitignore' \
+            ':(exclude)LICENSE' \
+            ':(exclude)*.md' \
+            ':(exclude)*.bat' \
+            ':(exclude)*/test' \
+            ':(exclude)*/test/*' \
+            ':(exclude)config/MasterTranslations.xml'
+          mv "$RUNNER_TEMP/FS25_Courseplay.zip" .
       - name: Get Version
         id: get_version
-        run: echo "version=$(grep '<version>' modDesc.xml | sed -e 's/<\/*version>//g' -e 's/^[ \t]*//')" >> $GITHUB_ENV
+        run: |
+          version=$(grep '<version>' modDesc.xml | sed -e 's/<\/*version>//g' -e 's/^[ \t]*//')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Upload Release
-        uses: ncipollo/release-action@v1.12.0
+        uses: ncipollo/release-action@v1.21.0
         with:
           artifacts: "FS25_Courseplay.zip"
-          tag: '${{ env.version }}'
-          name: 'Courseplay for FS25 v${{ env.version }}'
+          tag: '${{ steps.get_version.outputs.version }}'
+          name: 'Courseplay for FS25 v${{ steps.get_version.outputs.version }}'
           body: ${{ github.event.head_commit.message }}
           generateReleaseNotes: 'true'
           skipIfReleaseExists: 'true'

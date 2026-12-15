@@ -5,7 +5,7 @@ name: Run unit tests
 # - push will trigger when a push to any branch is made (only when any lua file is changed)
 # - pull_request will trigger when a PR is made and when new commits are made on a PR (only when any lua file is changed)
 # - workflow_dispatch is a manual trigger
-on: 
+on:
   push:
     paths:
       - '**.lua'
@@ -14,15 +14,23 @@ on:
       - '**.lua'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: unit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 # The list of jobs this workflow executes
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
       - name: Setup Lua
-        uses: leafo/gh-actions-lua@v10
+        uses: leafo/gh-actions-lua@v13
         with:
           # because atan2 is deprecated in 5.3
           luaVersion: "5.2.4"
@@ -33,6 +41,9 @@ jobs:
           lua CpMathUtilTest.lua
           lua MovingAverageTest.lua
           lua LoggerTest.lua
+      # Note: not all test files are wired up here yet (for example IslandTest,
+      # OrchardCourseTest, VectorTest and several scripts/test integration tests).
+      # Add them once they are verified to pass in CI.
       - name: Run course generator unit tests
         run: |
           pushd scripts/courseGenerator/test
@@ -49,10 +60,10 @@ jobs:
           lua SliderTest.lua
           lua RowPatternTest.lua
           lua RowTest.lua
-          lua SliderTest.lua
           lua TransformTest.lua
           lua VertexTest.lua
           lua WrapAroundIndexTest.lua
           popd
           pushd scripts/pathfinder/test
           lua GraphPathfinderTest.lua
+          popd

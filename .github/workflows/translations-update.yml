@@ -1,4 +1,3 @@
-
 # 1) This workflow formats and updates the translation files.
 # 2) Adds translators to the contributor files.
 
@@ -7,91 +6,105 @@
 # The workflow name
 name: Update-translations
 
-# Controls when the workflow will run
-on: 
-    push:
-        paths:
-            - "**/translations/**"
-            - "**/config/MasterTranslations.xml"
-            - "**/config/HelpMenu.xml"
-            - "**/contributors.json" # It's possible to add translators manually here.
-    # Allows you to run this workflow manually from the Actions tab
-    workflow_dispatch:
+on:
+  push:
+    paths:
+      - "translations/**"
+      - "config/MasterTranslations.xml"
+      - "config/HelpMenu.xml"
+      - "contributors.json" # It's possible to add translators manually here.
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: update-translations-${{ github.ref }}
+  cancel-in-progress: false
 
 # The list of jobs this workflow executes
 jobs:
-    # Updates the translations
-    update_translations:
-        name: Update translations
-        runs-on: ubuntu-latest
-        outputs:
-            files: ${{ steps.changedFiles.outputs.all_changed_files }}
-        steps:
-            - name: Checkout repository
-              uses: actions/checkout@v3
-              with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.event.pull_request.head.ref }}
-                  fetch-depth: 0
-            - name: Setup python
-              uses: actions/setup-python@v4
-              with:
-                  python-version: '3.x' # Version range or exact version of a Python version to use, using SemVer's version range syntax
-                  architecture: 'x64' # optional x64 or x86. Defaults to x64 if not specified
-            - name: Update translation xml files.
-              run: | 
-                  python -m pip install lxml
-                  python .github/scripts/update-translations/updateTranslations.py
-            - name: Commit files
-              uses: stefanzweifel/git-auto-commit-action@v4
-              with:
-                commit_message: Updated translations
-            ########  Gets all changed files to determine the contributors
-            - name: Checkout repository
-              uses: actions/checkout@v3
-              with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.event.pull_request.head.ref }}
-                  fetch-depth: 0
-            - name: Setup node
-              uses: actions/setup-node@v3
-              with:
-                node-version: 16
-            - name: Get changed files
-              id: changedFiles
-              uses: tj-actions/changed-files@v41
-              with:
-                files: |
-                  translations/**
-                  config/MasterTranslations.xml
-            - name: List all changed files
-              run: |
-                  for file in ${{ steps.changedFiles.outputs.all_changed_files }}; do
-                      echo "$file was changed"
-                  done
-              
-    
-    update_contributors:
-        name: Update contributors
-        runs-on: ubuntu-latest
-        needs: [update_translations]
-        steps:
-          - name: Checkout repository
-            uses: actions/checkout@v3
-            with:
-                repository: ${{ github.event.pull_request.head.repo.full_name }}
-                ref: ${{ github.event.pull_request.head.ref }}
-                fetch-depth: 0
-          #Pulls the translation changes from above.
-          - name: Pull changes
-            run: git pull origin
-          - name: Create local changes
-            run: |
-                cd .github/scripts/update-contributors
-                node index.js ${{ github.actor }} ${{ needs.update_translations.outputs.files }}
-          - name: Commit files
-            uses: stefanzweifel/git-auto-commit-action@v4
-            with:
-                commit_message: Updated contributors
-    
+  # Updates the translations
+  update_translations:
+    name: Update translations
+    runs-on: ubuntu-24.04
+    outputs:
+      files: ${{ steps.changedFiles.outputs.all_changed_files }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Setup python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+          architecture: "x64"
+
+      - name: Update translation xml files
+        run: |
+          python -m pip install lxml
+          python .github/scripts/update-translations/updateTranslations.py
+
+      - name: Commit files
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: Updated translations
+
+      # Gets all changed files to determine the contributors
+      - name: Setup node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Get changed files
+        id: changedFiles
+        # Pinned to the full commit SHA on purpose: earlier tags of this action
+        # were affected by CVE-2025-30066.
+        uses: tj-actions/changed-files@9426d40962ed5378910ee2e21d5f8c6fcbf2dd96 # v47.0.6
+        with:
+          files: |
+            translations/**
+            config/MasterTranslations.xml
+
+      - name: List all changed files
+        env:
+          CHANGED_FILES: ${{ steps.changedFiles.outputs.all_changed_files }}
+        run: |
+          for file in $CHANGED_FILES; do
+            echo "$file was changed"
+          done
+
+  update_contributors:
+    name: Update contributors
+    runs-on: ubuntu-24.04
+    needs: [update_translations]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # Pulls the translation changes from above.
+      - name: Pull changes
+        run: git pull --rebase origin "$GITHUB_REF_NAME"
+
+      - name: Setup node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Create local changes
+        env:
+          ACTOR: ${{ github.actor }}
+          CHANGED_FILES: ${{ needs.update_translations.outputs.files }}
+        run: |
+          cd .github/scripts/update-contributors
+          node index.js "$ACTOR" $CHANGED_FILES
+
+      - name: Commit files
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: Updated contributors
