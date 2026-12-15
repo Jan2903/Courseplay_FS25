@@ -1,12 +1,10 @@
 name: Update Templates
 
 # Keeps the version dropdowns in the issue templates in sync with
-# .github/scripts/update-templates/config.json and the current modDesc.xml.
+# .github/scripts/update-templates/config.json.
 on:
   push:
     paths:
-      # A new release changes the mod version, so the templates must follow.
-      - "modDesc.xml"
       - ".github/ISSUE_TEMPLATE/**"
       - ".github/scripts/update-templates/**"
       - ".github/workflows/templates-update.yml"

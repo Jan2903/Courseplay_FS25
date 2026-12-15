@@ -1,4 +1,4 @@
-import yaml, os, json, re
+import yaml, os, json
 import xml.etree.ElementTree as ET
 
 scriptDir = os.path.dirname(os.path.abspath(__file__))
@@ -34,6 +34,16 @@ def getModVersion() -> str|None:
         return None
     return version.strip() if version else None
 
+# Warns when the released version from modDesc.xml is missing in config.json.
+# config.json stays the single source of truth for the template dropdowns.
+def warnIfVersionMissing(config : dict) -> None:
+    version = getModVersion()
+    if not version or version in config["cp_versions"]:
+        return
+    print("::warning::modDesc.xml version " + version + " is missing in "
+          + os.path.basename(configPath) + " (cp_versions). Add it so the "
+          + "issue templates offer the current version.")
+
 # Updates the possible cp and game versions
 def updateTemplateFile(filename : str, config : dict) -> None:
     path = os.path.join(issueTemplateDir, filename)
@@ -56,11 +66,9 @@ def main():
     with open(configPath, "r") as file:
         config = json.load(file)
 
-        # The version currently in modDesc.xml is always the newest one, so it
-        # does not have to be added to config.json manually on every release.
-        version = getModVersion()
-        if version and re.fullmatch(r"\d+(?:\.\d+)+", version) and not version in config["cp_versions"]:
-            config["cp_versions"].append(version)
+        # config.json is maintained in the release commit; just point out when
+        # that was forgotten.
+        warnIfVersionMissing(config)
         for version in config["modhub_versions"]:
             if not version in config["cp_versions"]:
                 config["cp_versions"].append(version)
