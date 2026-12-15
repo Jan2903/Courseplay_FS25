@@ -1,4 +1,4 @@
-import yaml, os, json
+import yaml, os, json, re
 import xml.etree.ElementTree as ET
 
 scriptDir = os.path.dirname(os.path.abspath(__file__))
@@ -59,7 +59,7 @@ def main():
         # The version currently in modDesc.xml is always the newest one, so it
         # does not have to be added to config.json manually on every release.
         version = getModVersion()
-        if version and not version in config["cp_versions"]:
+        if version and re.fullmatch(r"\d+(?:\.\d+)+", version) and not version in config["cp_versions"]:
             config["cp_versions"].append(version)
         for version in config["modhub_versions"]:
             if not version in config["cp_versions"]:
