@@ -1,10 +1,12 @@
 name: Build Release
 
+# Builds FS25_Courseplay.zip and publishes it as a GitHub release.
 on:
   push:
     branches:
       - main
     paths:
+      # Only a version bump in modDesc.xml should create a release.
       - modDesc.xml
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -17,14 +19,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
-    # Automatic releases only from the canonical repository or our test fork.
-    # Forks may also create a release manually for testing.
+  release:
+    name: Build Release
+    # Automatic releases only from the canonical repository or the temporary
+    # test fork. Every repository may create a release manually for testing.
     if: github.repository == 'Courseplay/Courseplay_FS25' || github.repository == 'Jan2903/Courseplay_FS25' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
-      - name: Build Release Zip
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build release archive
         run: |
           git archive --format=zip --output="$RUNNER_TEMP/FS25_Courseplay.zip" HEAD . \
             ':(exclude).github' \
@@ -37,17 +43,18 @@ jobs:
             ':(exclude)*/test/*' \
             ':(exclude)config/MasterTranslations.xml'
           mv "$RUNNER_TEMP/FS25_Courseplay.zip" .
-      - name: Get Version
+
+      - name: Get version
         id: get_version
         run: |
           version=$(grep '<version>' modDesc.xml | sed -e 's/<\/*version>//g' -e 's/^[ \t]*//')
           echo "version=$version" >> "$GITHUB_OUTPUT"
-      - name: Upload Release
+
+      - name: Create release
         uses: ncipollo/release-action@v1.21.0
         with:
           artifacts: "FS25_Courseplay.zip"
           tag: '${{ steps.get_version.outputs.version }}'
           name: 'Courseplay for FS25 v${{ steps.get_version.outputs.version }}'
-          body: ${{ github.event.head_commit.message }}
           generateReleaseNotes: 'true'
           skipIfReleaseExists: 'true'

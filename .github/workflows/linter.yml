@@ -1,24 +1,17 @@
----
-#################################
-#################################
-## Super Linter GitHub Actions ##
-#################################
-#################################
 name: Lint Code Base
 
-#############################
-# Start the job on all push #
-#############################
+# Validates all XML files with super-linter.
+# Runs on pull requests targeting main and on pushes to any other branch.
 on:
   push:
     branches-ignore: [master, main]
     paths:
-      - '**.xml'
-    # Remove the line above to run when pushing to master or main
+      - "**.xml"
   pull_request:
     branches: [master, main]
     paths:
-      - '**.xml'
+      - "**.xml"
+  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
 permissions:
@@ -30,34 +23,19 @@ concurrency:
   group: lint-${{ github.ref }}
   cancel-in-progress: true
 
-###############
-# Set the Job #
-###############
 jobs:
-  build:
-    # Name the Job
+  lint:
     name: Lint Code Base
-    # Set the agent to run on
     runs-on: ubuntu-24.04
-
-    ##################
-    # Load all steps #
-    ##################
+    timeout-minutes: 20
     steps:
-      ##########################
-      # Checkout the code base #
-      ##########################
-      - name: Checkout Code
+      - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          # Full git history is needed to get a proper
-          # list of changed files within `super-linter`
+          # Full history is needed so super-linter can detect the changed files.
           fetch-depth: 0
 
-      ################################
-      # Run Linter against code base #
-      ################################
-      - name: Lint Code Base
+      - name: Run Super-Linter
         uses: super-linter/super-linter/slim@v9
         env:
           VALIDATE_ALL_CODEBASE: false

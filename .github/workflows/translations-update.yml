@@ -3,32 +3,36 @@
 
 # Original implementation by: https://github.com/Thodor12
 
-# The workflow name
-name: Update-translations
+name: Update Translations
 
 on:
   push:
     paths:
       - "translations/**"
       - "config/MasterTranslations.xml"
-      - "config/HelpMenu.xml"
-      - "contributors.json" # It's possible to add translators manually here.
+      # Scripts: changes to them must be tested by running the workflow.
+      - ".github/scripts/update-translations/**"
+      # contributors.json lives here; manual translator entries are picked up.
+      - ".github/scripts/update-contributors/**"
+      - ".github/workflows/translations-update.yml"
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Shares its group with the templates workflow: both workflows commit
+# back to the same branch and must not push at the same time.
 concurrency:
-  group: update-translations-${{ github.ref }}
+  group: auto-commit-${{ github.ref }}
   cancel-in-progress: false
 
-# The list of jobs this workflow executes
 jobs:
-  # Updates the translations
+  # Rewrites the translation files based on config/MasterTranslations.xml.
   update_translations:
-    name: Update translations
+    name: Update Translations
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     outputs:
       files: ${{ steps.changedFiles.outputs.all_changed_files }}
     steps:
@@ -37,24 +41,25 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Setup python
+      - name: Set up Python
         uses: actions/setup-python@v7
         with:
           python-version: "3.x"
           architecture: "x64"
 
-      - name: Update translation xml files
+      - name: Update translation files
         run: |
           python -m pip install lxml
           python .github/scripts/update-translations/updateTranslations.py
 
-      - name: Commit files
+      - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Updated translations
 
-      # Gets all changed files to determine the contributors
-      - name: Setup node
+      # Collects the translation files changed by this run, so the next job
+      # knows which languages got a new translator.
+      - name: Set up Node
         uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -69,7 +74,7 @@ jobs:
             translations/**
             config/MasterTranslations.xml
 
-      - name: List all changed files
+      - name: List changed files
         env:
           CHANGED_FILES: ${{ steps.changedFiles.outputs.all_changed_files }}
         run: |
@@ -77,9 +82,12 @@ jobs:
             echo "$file was changed"
           done
 
+  # Adds the pusher as translator for the languages changed above and
+  # regenerates Contributors.md.
   update_contributors:
-    name: Update contributors
+    name: Update Contributors
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     needs: [update_translations]
     steps:
       - name: Checkout repository
@@ -87,16 +95,16 @@ jobs:
         with:
           fetch-depth: 0
 
-      # Pulls the translation changes from above.
+      # Pulls the translation commit from the job above.
       - name: Pull changes
         run: git pull --rebase origin "$GITHUB_REF_NAME"
 
-      - name: Setup node
+      - name: Set up Node
         uses: actions/setup-node@v7
         with:
           node-version: 24
 
-      - name: Create local changes
+      - name: Update contributors
         env:
           ACTOR: ${{ github.actor }}
           CHANGED_FILES: ${{ needs.update_translations.outputs.files }}
@@ -104,7 +112,7 @@ jobs:
           cd .github/scripts/update-contributors
           node index.js "$ACTOR" $CHANGED_FILES
 
-      - name: Commit files
+      - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Updated contributors
