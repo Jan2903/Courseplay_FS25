@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - test/release-workflow
 jobs:
   build:
     runs-on: ubuntu-latest
