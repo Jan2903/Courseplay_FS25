@@ -50,7 +50,8 @@ body:
     - 8.1.0.3
     - 8.2.0.0
     - 8.2.0.1
-    default: 29
+    - 8.2.0.100
+    default: 30
   validations:
     required: true
 - type: dropdown
