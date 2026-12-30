@@ -13,7 +13,7 @@
     <text name="CP_automatic" text="自動"/>
     <text name="CP_unit_meter" text="m"/>
     <text name="CP_unit_foot" text="ft"/>
-    <text name="CP_copy" text="Copy course: "/>
+    <text name="CP_copy" text="Copy course:"/>
     <text name="CP_callManualUnloader" text="Unloader"/>
     <text name="CP_callManualUnloaderActive" text="ACTIVE"/>
     <text name="CP_callManualUnloaderInactive" text="OFF"/>
@@ -23,20 +23,20 @@
     <text name="CP_error_field_detection_still_running" text="Field detection still running."/>
     <text name="CP_error_field_detection_failed" text="Field detection failed."/>
     <text name="CP_error_not_on_field" text="フィールドポジションが選択されていません"/>
-    <text name="CP_error_unloader_to_far_away_from_field" text="Unloader to far away from the field."/>
-    <text name="CP_error_start_position_to_far_away_from_field" text="Starting position to far away from the field."/>
+    <text name="CP_error_unloader_to_far_away_from_field" text="Unloader too far away from the field."/>
+    <text name="CP_error_start_position_to_far_away_from_field" text="Starting position too far away from the field."/>
     <text name="CP_error_giants_unloader_not_available" text="Giants unloader not available."/>
     <text name="CP_error_fieldUnloadPosition_too_far_away_from_field" text="Field unload position is too far away from the field."/>
     <text name="CP_error_no_bunkerSilo_found" text="No silo found."/>
-    <text name="CP_error_no_heap_found" text="No silo found."/>
+    <text name="CP_error_no_heap_found" text="No heap found."/>
     <text name="CP_error_no_unload_trigger_found" text="No unloading point found."/>
-    <text name="CP_error_unload_target_to_far_away_from_silo" text="Chosen unloading point is to far away from the silo."/>
+    <text name="CP_error_unload_target_to_far_away_from_silo" text="Selected unloading point is too far away from the silo."/>
     <!---->
     <!--AI job parameters-->
     <!---->
     <text name="CP_fieldWorkJobParameters_fieldPosition_title" text="フィールドポジション（開始地点）"/>
     <text name="CP_fieldWorkJobParameters_bunkerSiloPosition_title" text="Silo position:"/>
-    <text name="CP_fieldWorkJobParameters_parkPosition_title" text="Park position:"/>
+    <text name="CP_fieldWorkJobParameters_parkPosition_title" text="Parking position:"/>
     <text name="CP_fieldWorkJobParameters_subTitle_startAt" text="開始地点:"/>
     <text name="CP_fieldWorkJobParameters_startAt_title" text="開始地点:"/>
     <text name="CP_fieldWorkJobParameters_startAt_tooltip" text="野外作業の開始地点"/>
@@ -75,7 +75,7 @@
     <text name="CP_combineUnloaderJobParameters_subTitle_giantsUnloader" text="Giants unloader:"/>
     <text name="CP_combineUnloaderJobParameters_useGiantsUnload_title" text="Use giants unloader:"/>
     <text name="CP_combineUnloaderJobParameters_unloadingStation_title" text="Unloading station:"/>
-    <text name="CP_combineUnloaderJobParameters_subTitle_fieldUnload" text="Giants unloader:"/>
+    <text name="CP_combineUnloaderJobParameters_subTitle_fieldUnload" text="Unloading on the field:"/>
     <text name="CP_combineUnloaderJobParameters_useFieldUnload_title" text="Use unload on field:"/>
     <text name="CP_combineUnloaderJobParameters_fieldUnloadPosition_title" text="Field unloading position:"/>
     <text name="CP_combineUnloaderJobParameters_unloadingTipSide_title" text="Trailer tip side:"/>
@@ -118,7 +118,7 @@
     <text name="CP_ai_messageErrorIsFull" text="AIヘルパー %s が予期せず作業を停止しました - タンクが満杯です!"/>
     <text name="CP_ai_messageError" text="AI worker %s has stopped work unexpectedly - left the course!"/>
     <text name="CP_ai_messageErrorWrongBaleWrapType" text="AI worker %s has stopped work unexpectedly - no bales of selected type found!"/>
-    <text name="CP_ai_messageErrorNoPathFound" text="AI worker %s has stopped work unexpectedly - no Path found!"/>
+    <text name="CP_ai_messageErrorNoPathFound" text="AI worker %s has stopped work unexpectedly - no path found!"/>
     <text name="CP_ai_messageErrorGroundUnloadNotSupported" text="AI worker %s has stopped work unexpectedly - unloading on the field not possible!"/>
     <text name="CP_ai_messageErrorCutterNotSupported" text="AI worker %s has stopped work unexpectedly - attaching of the header is impossible!"/>
     <text name="CP_ai_messageErrorAutomaticCutterAttachNotActive" text="AI worker %s has stopped work unexpectedly - automatic cutter attach disabled!"/>
@@ -212,13 +212,13 @@
     <text name="CP_vehicle_setting_toolOffsetX_tooltip" text="作業機の位置を水平方向にオフセットします"/>
     <text name="CP_vehicle_setting_baleCollectorOffset_title" text="Bale pickup offset"/>
     <text name="CP_vehicle_setting_baleCollectorOffset_tooltip" text="Offset for the bale collector"/>
-    <text name="CP_vehicle_setting_combineOffsetX_title" text="Offset forwards/backwards"/>
-    <text name="CP_vehicle_setting_combineOffsetX_tooltip" text="Offset for harvester pipe with forwards(+) and backwards(-)"/>
+    <text name="CP_vehicle_setting_combineOffsetX_title" text="Offset left/right"/>
+    <text name="CP_vehicle_setting_combineOffsetX_tooltip" text="Offset for harvester pipe right(+) and left(-)"/>
     <text name="CP_vehicle_setting_combineOffsetZ_title" text="Offset forwards/backwards"/>
-    <text name="CP_vehicle_setting_combineOffsetZ_tooltip" text="Offset for harvester pipe with forwards(+) and backwards(-)"/>
+    <text name="CP_vehicle_setting_combineOffsetZ_tooltip" text="Offset for harvester pipe forwards(+) and backwards(-)"/>
     <text name="CP_vehicle_setting_fullThreshold_title" text="Empty when over:"/>
     <text name="CP_vehicle_setting_fullThreshold_tooltip" text="TODO"/>
-    <text name="CP_vehicle_setting_useAdditiveFillUnit_title" text="Check for silage additive."/>
+    <text name="CP_vehicle_setting_useAdditiveFillUnit_title" text="Check for silage additive"/>
     <text name="CP_vehicle_setting_useAdditiveFillUnit_tooltip" text="If active and silage additive is emtpy, the driver will stop."/>
     <text name="CP_vehicle_setting_symmetricLaneChange_title" text="対称レーン切り替え"/>
     <text name="CP_vehicle_setting_symmetricLaneChange_tooltip" text="複数同時作業時、ラインに対して対称的にレーンの切り替えをします"/>
@@ -227,7 +227,7 @@
     <text name="CP_vehicle_setting_debugActive_title" text="車両デバッグ"/>
     <text name="CP_vehicle_setting_debugActive_tooltip" text="車両のデバッグを有効/無効にします"/>
     <text name="CP_vehicle_setting_refillOnTheField_title" text="Refill tool"/>
-    <text name="CP_vehicle_setting_refillOnTheField_tooltip" text="Refill tool on the field"/>
+    <text name="CP_vehicle_setting_refillOnTheField_tooltip" text="Tool waits on the field to be refilled."/>
     <text name="CP_vehicle_setting_refillOnTheField_waiting" text="Waiting"/>
     <text name="CP_vehicle_setting_refillOnTheField_active" text="Active"/>
     <text name="CP_vehicle_setting_manualChopperSide_title" text="Manual forage harvester: unloader position"/>
@@ -247,9 +247,9 @@
     <text name="CP_vehicle_setting_bunkerSiloWorkWidth_title" text="Work width"/>
     <text name="CP_vehicle_setting_bunkerSiloWorkWidth_tooltip" text="Work width. Value: 0 - 50"/>
     <text name="CP_vehicle_setting_levelerHeightOffset_title" text="Shield height offset"/>
-    <text name="CP_vehicle_setting_levelerHeightOffset_tooltip" text="Offset of the shield form the ground. Value: 0 - 1"/>
-    <text name="CP_vehicle_setting_loadingShovelHeightOffset_title" text="Shovel loading offset. Value: -1 - 1"/>
-    <text name="CP_vehicle_setting_loadingShovelHeightOffset_tooltip" text="Shovel loading offset. Value: -1 - 1"/>
+    <text name="CP_vehicle_setting_levelerHeightOffset_tooltip" text="Height offset from the shield to the ground. Value: 0 - 1"/>
+    <text name="CP_vehicle_setting_loadingShovelHeightOffset_title" text="Shovel height offset"/>
+    <text name="CP_vehicle_setting_loadingShovelHeightOffset_tooltip" text="Height offset for the shovel loading position. Value: -1 - 1"/>
     <!---->
     <!--Vehicle settings speed-->
     <!---->
@@ -271,12 +271,12 @@
     <text name="CP_vehicle_setting_sowingMachineFertilizerEnabled_title" text="播種機の肥料"/>
     <text name="CP_vehicle_setting_sowingMachineFertilizerEnabled_tooltip" text="有効にすると播種機の肥料を使用します"/>
     <text name="CP_vehicle_setting_optionalSowingMachineEnabled_title" text="Sowing option"/>
-    <text name="CP_vehicle_setting_optionalSowingMachineEnabled_tooltip" text="Turns on or off the additional sowing function of the machine"/>
+    <text name="CP_vehicle_setting_optionalSowingMachineEnabled_tooltip" text="Turns on or off the additional sowing function of the machine."/>
     <!---->
     <!--Vehicle settings combine-->
     <!---->
     <text name="CP_vehicle_setting_automaticCutterAttach_title" text="Automatic cutter attach"/>
-    <text name="CP_vehicle_setting_automaticCutterAttach_tooltip" text="Allows automatic attachment of a cutter, which needs to be attach as a trailer or on a seperate header trailer."/>
+    <text name="CP_vehicle_setting_automaticCutterAttach_tooltip" text="Allows automatic attaching of a cutter, which needs to be attached as a trailer or on a seperate header trailer."/>
     <text name="CP_vehicle_setting_pipeAlwaysUnfold_title" text="パイプの展開"/>
     <text name="CP_vehicle_setting_pipeAlwaysUnfold_tooltip" text="コンバイン（収穫機）のタンクが満杯になったらパイプを展開します"/>
     <text name="CP_vehicle_setting_stopForUnload_title" text="荷下ろし時の停車"/>
@@ -299,7 +299,7 @@
     <!---->
     <text name="CP_vehicle_courseGeneratorSetting_title" text="[%s]のコース生成設定"/>
     <text name="CP_vehicle_courseGeneratorSetting_subTitle_basic" text="一般設定"/>
-    <text name="CP_vehicle_courseGeneratorSetting_subTitle_vineField" text="Vine field settings"/>
+    <text name="CP_vehicle_courseGeneratorSetting_subTitle_vineField" text="Vine settings"/>
     <text name="CP_vehicle_courseGeneratorSetting_subTitle_fieldwork" text="Fieldwork settings"/>
     <text name="CP_vehicle_courseGeneratorSetting_subTitle_headland" text="まくら地設定"/>
     <text name="CP_vehicle_courseGeneratorSetting_subTitle_center" text="フィールド内設定"/>
@@ -319,11 +319,11 @@
     <text name="CP_vehicle_courseGeneratorSetting_rowsPerLand_title" text="ブロックのレーン数"/>
     <text name="CP_vehicle_courseGeneratorSetting_rowsPerLand_tooltip" text="作業領域で[往復（ブロック）]を選択した場合、各ブロックのレーン数を設定します(2～24レーン)"/>
     <text name="CP_vehicle_courseGeneratorSetting_headlandClockwise_title" text="Headland direction"/>
-    <text name="CP_vehicle_courseGeneratorSetting_headlandClockwise_tooltip" text="Should the vehicle drive clockwise or counterclockwise on the headland."/>
+    <text name="CP_vehicle_courseGeneratorSetting_headlandClockwise_tooltip" text="Drive clockwise or counterclockwise on the headland."/>
     <text name="CP_vehicle_courseGeneratorSetting_centerClockwise_title" text="Center direction"/>
-    <text name="CP_vehicle_courseGeneratorSetting_centerClockwise_tooltip" text="Should the vehicle drive clockwise or counterclockwise on the headland."/>
-    <text name="CP_vehicle_courseGeneratorSetting_islandHeadlandClockwise_title" text="Island Headland direction"/>
-    <text name="CP_vehicle_courseGeneratorSetting_islandHeadlandClockwise_tooltip" text="Should the vehicle drive clockwise or counterclockwise on the headland."/>
+    <text name="CP_vehicle_courseGeneratorSetting_centerClockwise_tooltip" text="Drive the center of the field clockwise or counterclockwise."/>
+    <text name="CP_vehicle_courseGeneratorSetting_islandHeadlandClockwise_title" text="Island headland direction"/>
+    <text name="CP_vehicle_courseGeneratorSetting_islandHeadlandClockwise_tooltip" text="Bypass islands clockwise or counterclockwise."/>
     <text name="CP_vehicle_courseGeneratorSetting_headlandClockwise_clockwise" text="clockwise"/>
     <text name="CP_vehicle_courseGeneratorSetting_headlandClockwise_counterclockwise" text="counterclockwise"/>
     <text name="CP_vehicle_courseGeneratorSetting_centerClockwise_clockwise" text="clockwise"/>
@@ -341,19 +341,19 @@
     <text name="CP_vehicle_courseGeneratorSetting_evenRowWidth_title" text="even row width"/>
     <text name="CP_vehicle_courseGeneratorSetting_evenRowWidth_tooltip" text="Reduces the working width to achieve an even distribution across all lanes."/>
     <text name="CP_vehicle_courseGeneratorSetting_sharpenCorners_title" text="Sharpen headland corners"/>
-    <text name="CP_vehicle_courseGeneratorSetting_sharpenCorners_tooltip" text="Sharpen corners of non-rounded headlands"/>
+    <text name="CP_vehicle_courseGeneratorSetting_sharpenCorners_tooltip" text="On non-rounded headlands, add a headland turn maneuver where the headland direction changes abruptly."/>
     <text name="CP_vehicle_courseGeneratorSetting_headlandsWithRoundCorners_title" text="Number of round corners"/>
-    <text name="CP_vehicle_courseGeneratorSetting_headlandsWithRoundCorners_tooltip" text="Number of round corners, starting with the first headland."/>
+    <text name="CP_vehicle_courseGeneratorSetting_headlandsWithRoundCorners_tooltip" text="Number of headlands with round corners, starting with the outermost headland."/>
     <text name="CP_vehicle_courseGeneratorSetting_turningRadius_title" text="Corner radius"/>
     <text name="CP_vehicle_courseGeneratorSetting_turningRadius_tooltip" text="Radius of round corners, based on the turning radius of the vehicle. Value: 5 - 15"/>
-    <text name="CP_vehicle_courseGeneratorSetting_autoRowAngle_title" text="Up/down row direction"/>
+    <text name="CP_vehicle_courseGeneratorSetting_autoRowAngle_title" text="Direction of rows"/>
     <text name="CP_vehicle_courseGeneratorSetting_autoRowAngle_tooltip" text="Direction of the rows in the center of the field."/>
     <text name="CP_vehicle_courseGeneratorSetting_autoRowAngle_automatic" text="automatic"/>
     <text name="CP_vehicle_courseGeneratorSetting_autoRowAngle_manual" text="manual"/>
     <text name="CP_vehicle_courseGeneratorSetting_manualRowAngleDeg_title" text="往復レーンの角度"/>
     <text name="CP_vehicle_courseGeneratorSetting_manualRowAngleDeg_tooltip" text="[往復レーン方向]の[マニュアル]を選択した場合、往復するレーンの方向（角度）を設定します (北=0° 設定角度:0～175°)"/>
-    <text name="CP_vehicle_courseGeneratorSetting_bypassIslands_title" text="Island bypass mode"/>
-    <text name="CP_vehicle_courseGeneratorSetting_bypassIslands_tooltip" text="How the course should bypass islands in the field."/>
+    <text name="CP_vehicle_courseGeneratorSetting_bypassIslands_title" text="Island bypass"/>
+    <text name="CP_vehicle_courseGeneratorSetting_bypassIslands_tooltip" text="Bypass islands on the field or ignore them."/>
     <text name="CP_vehicle_courseGeneratorSetting_nIslandHeadlands_title" text="Island headlands"/>
     <text name="CP_vehicle_courseGeneratorSetting_nIslandHeadlands_tooltip" text="Number of headlands around islands. Value: 1 - 10"/>
     <text name="CP_vehicle_courseGeneratorSetting_startOnHeadland_title" text="作業開始地点"/>
@@ -364,7 +364,7 @@
     <text name="CP_vehicle_courseGeneratorSetting_multiTools_tooltip" text="同じコースを複数の車両で作業する時に設定します（作業は全ての車両が仕事を開始しなければなりません）"/>
     <text name="CP_vehicle_courseGeneratorSetting_useSameTurnWidth_title" text="Switching lanes"/>
     <text name="CP_vehicle_courseGeneratorSetting_useSameTurnWidth_tooltip" text="Sets the lanes to always switch. This leads to similar turns. See help menu for more details."/>
-    <text name="CP_vehicle_courseGeneratorSetting_useBaseLineEdge_title" text="Field edge for line form"/>
+    <text name="CP_vehicle_courseGeneratorSetting_useBaseLineEdge_title" text="Rows follow field edge curve"/>
     <text name="CP_vehicle_courseGeneratorSetting_useBaseLineEdge_tooltip" text="The rows follow the curvature of the field edge nearest to the field marker."/>
     <text name="CP_vehicle_courseGeneratorSetting_narrowField_title" text="Narrow field"/>
     <text name="CP_vehicle_courseGeneratorSetting_narrowField_tooltip" text="Generates the headland only at the short edges of the field."/>
@@ -378,7 +378,7 @@
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineCenterOffset_left" text="Left side of the vine"/>
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineCenterOffset_center" text="On the vine"/>
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineCenterOffset_right" text="Right side of the vine"/>
-    <text name="CP_vehicle_vineCourseGeneratorSetting_vineMultiTools_title" text="Tools per course."/>
+    <text name="CP_vehicle_vineCourseGeneratorSetting_vineMultiTools_title" text="Tools per course"/>
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineMultiTools_tooltip" text="How many Tools can work together. More Information in the help Menu."/>
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineRowsToSkip_title" text="Vines to skip"/>
     <text name="CP_vehicle_vineCourseGeneratorSetting_vineRowsToSkip_tooltip" text="Skip vines should only be used, when the tool works on both vines (left and right)."/>
@@ -401,12 +401,12 @@
     <text name="CP_global_setting_waitForRefueling_tooltip" text="Vehicle waits until it is refueled."/>
     <text name="CP_global_setting_brokenThreshold_title" text="Broken threshold"/>
     <text name="CP_global_setting_brokenThreshold_tooltip" text="Driver will be released, if the vehicle or an implement is more broken. 100% is off."/>
-    <text name="CP_global_setting_stopThreshingDuringRain_title" text="Stops harvester, while it's raining"/>
-    <text name="CP_global_setting_stopThreshingDuringRain_tooltip" text="If the setting is active, then all harvester wait for the raining to stop."/>
+    <text name="CP_global_setting_stopThreshingDuringRain_title" text="Stop harvesters while it's raining"/>
+    <text name="CP_global_setting_stopThreshingDuringRain_tooltip" text="If the setting is active, all harvesters will wait for the rain to stop."/>
     <text name="CP_global_setting_fruitDestruction_title" text="AI Helper fruit destruction"/>
     <text name="CP_global_setting_fruitDestruction_tooltip" text="Enable/disable the fruit destruction for helpers."/>
-    <text name="CP_global_setting_fruitDestruction_only_cp" text="Only activated for Coursesplay helpers"/>
-    <text name="CP_global_setting_fruitDestruction_all_helpers" text="Activated for every helpers"/>
+    <text name="CP_global_setting_fruitDestruction_only_cp" text="Activated for Courseplay helpers"/>
+    <text name="CP_global_setting_fruitDestruction_all_helpers" text="Activated for all helpers"/>
     <!---->
     <!--Global settings user settings-->
     <!---->
@@ -419,14 +419,14 @@
     <text name="CP_global_setting_showActionEventHelp_tooltip" text="Shows action event help texts."/>
     <text name="CP_global_setting_showsAllActiveCourses_title" text="すべてのコースを表示"/>
     <text name="CP_global_setting_showsAllActiveCourses_tooltip" text="アクティブなコースを全てマップに表示します"/>
-    <text name="CP_global_setting_drawOntoTheHudMap_title" text="Schows courses on the minimap"/>
+    <text name="CP_global_setting_drawOntoTheHudMap_title" text="Show courses on the minimap"/>
     <text name="CP_global_setting_drawOntoTheHudMap_tooltip" text="Enables drawing of the course onto the mini map."/>
     <text name="CP_global_setting_infoTextHudActive_title" text="Show info texts window"/>
     <text name="CP_global_setting_infoTextHudActive_tooltip" text="Displays an info text window."/>
-    <text name="CP_global_setting_infoTextHudActive_active_hide_without_message" text="Active but invisible without message"/>
+    <text name="CP_global_setting_infoTextHudActive_active_hide_without_message" text="Active with message"/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_title" text="Player mouse event"/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_tooltip" text="Enables/disables the player mouse event for the info text display outside of a vehicle."/>
-    <text name="CP_global_setting_isHudMoveable_title" text="Hud is moveable"/>
+    <text name="CP_global_setting_isHudMoveable_title" text="HUD is moveable"/>
     <text name="CP_global_setting_isHudMoveable_tooltip" text="Enables/disables the possiblity to move the hud."/>
     <text name="CP_global_setting_isInfoTextHudMoveable_title" text="Info text hud is moveable"/>
     <text name="CP_global_setting_isInfoTextHudMoveable_tooltip" text="Enables/disables the possiblity to move the info text hud."/>
@@ -463,7 +463,10 @@
     <text name="CP_courseManager_folder_dialog" text="フォルダ名:"/>
     <text name="CP_courseManager_course_dialog" text="コース名:"/>
     <text name="CP_courseManager_deleteWarning" text="Are you sure, you want to delete (%s)?"/>
-    <text name="CP_courseManager_editCourseWarning" text="Course editing might create problems for the course drivers. You should only use this tool, when the course generator can't create a good enough course. The course is saved automatically on closing of the editor and overrides the selected course. "/>
+    <text name="CP_courseManager_editCourseWarning" text="Course editing might create problems for the helper.
+You should only use this tool, when problems with the generated course occur.
+The course is saved automatically on closing of the editor and overrides the selected course.
+"/>
     <text name="CP_courseManager_deleteError" text="%sが空でないので消去できません"/>
     <text name="CP_courseManager_entryExistAlreadyError" text="%sに既に同じ名前のコースがあります"/>
     <text name="CP_courseManager_noAccessError" text="%sにアクセスできません"/>
@@ -476,7 +479,7 @@
     <!---->
     <!--Course editor-->
     <!---->
-    <text name="CP_editor_course_title" text="Course editor"/>
+    <text name="CP_editor_course_title" text="Course editor : %s"/>
     <text name="CP_editor_custom_field_title" text="Custom field editor : %s"/>
     <text name="CP_editor_change_lane_offset" text="Change selected lane offset(%s)"/>
     <text name="CP_editor_save_changes" text="Should the changes to %s be saved?"/>
@@ -487,7 +490,7 @@
     <text name="CP_editor_course_basic_delete_yesNo_deleteToLastWp_title" text="Are you sure, that all waypoint till the last one should be deleted?"/>
     <text name="CP_editor_course_basic_delete_err" text="To few waypoints left."/>
     <text name="CP_editor_course_basic_title" text="Basic"/>
-    <text name="CP_editor_course_basic_move_title" text="Move a waypoint"/>
+    <text name="CP_editor_course_basic_move_title" text="Moves a waypoint"/>
     <text name="CP_editor_course_basic_move_primary_text" text="primary"/>
     <text name="CP_editor_course_basic_insert_title" text="Insert waypoints"/>
     <text name="CP_editor_course_basic_insert_primary_text" text="primary"/>
@@ -496,7 +499,7 @@
     <text name="CP_editor_course_advanced_title" text="Advanced"/>
     <text name="CP_editor_course_advanced_changeTurn_title" text="Marks a waypoint as turn."/>
     <text name="CP_editor_course_advanced_changeTurn_primary_text" text="Adds or deletes a turning point. (The selected waypoint will be the turn start.)"/>
-    <text name="CP_editor_course_advanced_changeTurn_err" text="To close to another turning point."/>
+    <text name="CP_editor_course_advanced_changeTurn_err" text="Too close to another turning point."/>
     <text name="CP_editor_course_advanced_moveExtended_title" text="Moves multiple waypoints"/>
     <text name="CP_editor_course_advanced_moveExtended_primary_text" text="primary"/>
     <text name="CP_editor_course_advanced_moveExtended_secondary_text" text="secondary"/>
@@ -523,7 +526,7 @@
     <text name="CP_infoTexts_waitingForHoseSupply" text="Waiting for slurry/digestate supply"/>
     <text name="CP_infoTexts_waitingForHoseTool" text="Waiting for PnH implement readiness"/>
     <text name="CP_infoTexts_waitForRainToFinish" text="Waiting for rain to finish"/>
-    <text name="CP_infoTexts_waitForSnowToClear" text="Waits for snow to disappear"/>
+    <text name="CP_infoTexts_waitForSnowToClear" text="Waiting for snow to disappear"/>
     <text name="CP_infoTexts_waitForUnloader" text="Waiting on unloader"/>
     <text name="CP_infoTexts_errorStopped" text="Left the course, stopped"/>
     <text name="CP_infoTexts_wrongBaleWrapType" text="Wrong bale type"/>
@@ -554,8 +557,8 @@
     <text name="CP_customFieldManager_save" text="カスタムフィールドを保存する"/>
     <text name="CP_controllerGui_startRecording" text="カスタムフィールドのレコード開始"/>
     <text name="CP_controllerGui_stopRecording" text="カスタムフィールドのレコード停止"/>
-    <text name="CP_controllerGui_pauseRecording" text="Pause custom field recording."/>
-    <text name="CP_controllerGui_unpauseRecording" text="Unpause custom field recording."/>
+    <text name="CP_controllerGui_pauseRecording" text="Pause custom field recording"/>
+    <text name="CP_controllerGui_unpauseRecording" text="Unpause custom field recording"/>
     <!---->
     <!--CP ingame menu-->
     <!---->
@@ -564,101 +567,501 @@
     <!--Help menu-->
     <!---->
     <text name="CP_help_title" text="Courseplay"/>
-    <text name="CP_help_subTitle" text="A Modification for Farming Simulator 22 "/>
+    <text name="CP_help_subTitle" text="A Modification for Farming Simulator 25"/>
     <text name="CP_help_page_blank" text=""/>
     <text name="CP_help_page_General_title" text="General Information"/>
-    <text name="CP_help_page_GeneralBase_text" text=" Courseplay allows you to generate field courses with additional features, for example: headlands. It also enables the usage of balers and foragewagons, that can be send on the same course, as a mower or harvester from before. Another big feature is the collecting or wraping of bales on the field. New with this iteration of CP is the vine fieldwork. Fieldwork courses can be setup in multitool mode, which allows the use of up to 5 driver working in a convoy on the same field. It's also possible to have the combine unload in a trailer on/near the field automatically. Custom fieldborders can be assigned for courseplay to use, for example: in case of a meadow, which isn't recognised as a normal field. Lastly cp has a interface for Autodrive, which allows for refilling of a seeder at a nearby silo or unloading a foragewagon and so on.  For more information please visit our github: https://github.com/Courseplay/Courseplay_FS22 . There you can get help or report any issue you've experienced. Finally we thank every translator and our community for reporting bugs, giving use feedback and new ideas.  What is the expert Mode: When the expert Mode is deactivated, you have only access to some settings. The other settings are hidden and set to default values, which works in most situations. That way, we try to help Users to get easier into Courseplay without being overwhelmed from all the settings. "/>
+    <text name="CP_help_page_GeneralBase_text" text="
+Courseplay allows you to generate field courses with additional features, for example: headlands.
+It also enables the usage of balers and forage wagons, that can be send on the same course, as a mower or harvester from before.
+Another big feature is the collecting or wrapping of bales on the field.
+Courseplay is also able to work on rice fields and vines.
+Fieldwork courses can be setup in multitool mode, which allows the use of up to 5 driver working in a convoy on the same field.
+It's also possible to have the combine unload in a trailer on/near the field automatically.
+Custom field borders can be assigned for Courseplay to use, for example: in case of a meadow, which isn't recognised as a normal field.
+Lastly CP has an interface for AutoDrive, which allows for refilling of a seeder at a nearby silo or unloading a forage wagon and so on.
+Combine unloaders are able to create a heap near the field with their loaded fruit.
+In Farming Simulator 25, Courseplay got its own menu, which you can access over different buttons on the HUD.
+
+For more information please visit our GitHub: https://github.com/Courseplay/Courseplay_FS25 .
+There you can get help or report any issues you've experienced.
+Finally, we thank every translator and our community for reporting bugs, giving use feedback and new ideas.
+
+What is the expert mode:
+When the expert mode is deactivated, you only have access to some settings.
+The other settings are hidden and set to default values, which work in most situations.
+That way, we try to make it easier for new Courseplay users to get started without overwhelming them with the various settings.
+"/>
     <text name="CP_help_page_extendedJobMenu_title" text="Extended AI Menu"/>
-    <text name="CP_help_page_startJobMenuBase_text" text=" First you need to select a vehicle in the AI menu for generating a fieldwork course or gaining access to the vehicle settings and the course manager. The currently loaded course will be displayed on the map. The global settings are always visible. For generating a course and starting the courseplay jobs, you will need to create the job CP: Fieldwork or CP: wrap/collect bales, similar to the Giants helper. "/>
-    <text name="CP_help_page_startJobMenuFunctions_text" text=" To start off with your first CP job, you would have to select a vehicle and a possible valid implement which is supported for the job. Then, by clicking on create job, you can select CP: Fieldwork for fieldwork tools or CP: wrap/collect with a bale wrapper or bale collector attached. "/>
-    <text name="CP_help_page_readyJobMenuBase_text" text=" With a CP job selected, you would need to place the field position on a field for generating the course or using the bale finder on it. The position also roughly controls the starting point of your course. If you want to use the Giants helper to drive to the field, then you also need to set the target position close to the starting point of the course. The lane offset setting is only used if you want to have multiple helpers working on the same field. For this please checkout the separate help menu page below. "/>
-    <text name="CP_help_page_readyJobMenuFunctions_text" text=" When the field position is placed correctly on a field, you will see the field border drawn on the map. If you are creating a CP: Fieldwork job, you will gain access to the course generator settings.  "/>
-    <text name="CP_help_page_JobMenuExtras_text" text=" Now it's possible to start the driver directly from the menu. The Giants helper will drive to the target position and from there the CP job automatically takes over. Alternatively you can also start the driver from the HUD if you are close to the field with the vehicle or using the AutoDrive mod to deliver the CP job close to the field. "/>
-    <text name="CP_help_page_courseGeneratorBasic_title" text="Course generator basics"/>
-    <text name="CP_help_page_courseGeneratorBase_text" text=" Every fieldwork course is generated by the course generator. This is a mighty tool, which allows you to customize the generated course to your needs. If you are new to this, you should probably start by only changing the headland amount setting. After that you can always change the other values and hit generate course and have a look, what impact certain values have on the course. Experimenting with it and check what impact the different setting on different fields have is the best way to get used to it. "/>
-    <text name="CP_help_page_courseGeneratorBaseFunctions_text" text=" Basics: The first few values you see here, are real basic stuff. - Work width: Most tools get the exact work width detected and you won't have to care about this setting at all. Adjusting it, will have an impact on your overall course. - Multiple Tools: This setting is used when you want more then just one vehicle to work on your course. As this gets a bit more complicated, there is a separate help topic for it. - Number of Headlands: The best way to keep your vehicles on the field while turning at the end of each row is to add headlands. The Number of the Headlands multiplied by the work width should be at least the total length of your vehicle plus the attached tool. Center options: - Field center: There are different modes on how your field center pattern should look like. The classic and most used one is up/down. Spiral, Racetrack and Lands have their own specific advantages over the others. Lands for example will have the combine's pipe point out of the fruit most of the time to easier unload them. - Up/Down row direction: automatic mostly finds the best direction, but sometimes the longest edge fits better. If you are not happy with either one, choose manual and set the direction manually. - Rows to skip: This is a very helpful option to accelerate your work, as tools won't have to back up to turn into the next row. - Rows per Land: This has only impact when the field center is set to lands and will tell the generator how many rows each land should have. The more rows, the fewer lands will be generated. - Up/down row angle: When the Up/Down row direction is set to manual, this setting will tell the generate the direction. "/>
-    <text name="CP_help_page_courseGeneratorHeadland_text" text=" Headland settings will only show up, when you have set at least 1 at Number of headlands. You gain options for where to start on, corner settings, direction and overlap. Headlands are highly suggested to prevent tools leaving the field when turning. "/>
-    <text name="CP_help_page_courseGeneratorHeadlandFunctions_text" text=" - Start work on: As mentioned in the extended AI Menu, the field position is used to set the start or end position for the field work course. When set to start on headland, it tells where the start should be. When changed to start on rows, it will tell where to end the work. - Headland corners: Smooth will have a simple smoothing over the corners, This works for all tools, but will lead to tiny unworked patches in the corners. They can be reduced with overlap, but never disappear. Sharp will generate a turn based on the angle of the field border angle. Round will take the current selected vehicles turn radius into account to have the best round corner for that tool. - Headland direction: clockwise or counter-clockwise. This can be important for combines and harvesters, depending on wich side the pipe or conveyor belt is. - Headland overlap: How much % overlap all headlands should have. The first one will have no overlap with the field border, but the inner ones will overlap with their neighbour. "/>
-    <text name="CP_help_page_courseGeneratorCenter_text" text=" For the center of the field, different strategies are available to do the work. Mostly the selected tool is a reason to choose a specific strategie over the other. The available strategies where created based on feedback and informations from our community. The simple up down strategie works almost every time for any tool. But it can be better to choose another, for example when harvesting with a combine, lands is a better way to keep the pipe outside of the fruit for a more efficient unloading. For Chopping, racetrack can be a better solution for less narrow turns to make the work for the unloader easier. Spirale is a better solution for towed harvester with an offset, to keep the tool in the fruit and the tractor outside. "/>
-    <text name="CP_help_page_courseGeneratorCenterFunctions_text" text=" - Field center: There are different modes on how your field center pattern should look like. The classic and most used one is up/down. Spiral, Racetrack and Lands have their own specific advantages over the others. Lands for example will have the combine's pipe point out of the fruit most of the time to easier unload them. - Center direction: Works the same as the headland, but can now be set independantly. - Even row width: If the center of a field have a total width, that can't be evenly split over the work width of the tool, the 1st or last line will have a narrow rest work. To prevent this the width of each row gets reduced to have a even split over all lines. - Row direction: automatic mostly finds the best direction, but sometimes the longest edge fits better. If you are not happy with either one, choose manual and set the direction manually. - Row angle: When the row direction is set to manual, this setting appears and will tell the generator the direction of the rows.  These settings appear only for specific settings you have done before: - Rows to skip: Appears when field center is set to &quot;up/down&quot;. This is a very helpful option to accelerate your work, as tools won't have to back up to turn into the next row. - Rows per Land: Appears when field center is set to &quot;lands&quot;. This has only impact when the field center is set to lands and will tell the generator how many rows each land should have. The more rows, the fewer lands will be generated. - Spiral from inside: Appears when field center is set to &quot;spiral&quot;. - Number of circles: Appears when field center is set to &quot;racetrack&quot;. "/>
+    <text name="CP_help_page_startJobMenuBase_text" text="
+Helper settings are now under our own new &quot;Helper settings&quot; menu.
+It works much like the old AI Menu.
+Select a vehicle in the AI menu for creating a job, based on the attached tools or selected vehicle.
+Beside the map and the job settings, you will find the settings for the course generator and vine course generator at the top. Those are only accessible with a valid tool when you are creating a job.
+For generating a course and starting the Courseplay jobs, you will need to create the job CP: Fieldwork with a valid tool or vehicle.
+Tip: To gain quicker access, you can click on &quot;no course&quot; on the HUD. This will bring you to the menu with a job already created for the vehicle.
+"/>
+    <text name="CP_help_page_startJobMenuFunctions_text" text="
+To start off with your first CP job, you would have to select a vehicle and a possible valid implement which is supported for the job.
+Then, by clicking on create job, you can select a CP job for your selected tool or vehicle.
+"/>
+    <text name="CP_help_page_readyJobMenuBase_text" text="
+With a CP job selected, you would need to place the field position on a field for generating the course or using the bale finder on it.
+The position also roughly controls the starting point of your course.
+If you want to use the Giants helper to drive to the field, then you also need to set the target position close to the starting point of the course.
+The lane offset setting is only used if you want to have multiple helpers working on the same field. For this please check out the separate help menu page below.
+Tip: If you stand already on the field when you click on &quot;no course&quot; to enter the menu, the markers are already placed.
+"/>
+    <text name="CP_help_page_readyJobMenuFunctions_text" text="
+When the field position is placed correctly on a field, you will see the field border drawn on the map.
+If you are creating a CP: Fieldwork job, you will gain access to the course generator settings. 
+"/>
+    <text name="CP_help_page_JobMenuExtras_text" text="
+Now it's possible to start the driver directly from the menu. The Giants helper will drive to the target position and from there the CP job automatically takes over.
+Alternatively you can also start the driver from the HUD if you are close to the field with the vehicle or using the AutoDrive mod to deliver the CP job close to the field.
+"/>
+    <text name="CP_help_page_courseGeneratorBasic_title" text="Course Generator Basics"/>
+    <text name="CP_help_page_courseGeneratorBase_text" text="
+Courseplay's course generator is a sophisticated tool that can generate fieldwork courses customized for every possible job.
+It has many settings and it may take some time to familiarize yourself with it. If you are new to Courseplay, you should
+probably start playing with the number of headlands first and then venture into the more advanced settings.
+After changing a parameter, hit Generate to see what impact the setting has. The best way to explore all the possibilities
+the generator offers is to experiment with it.
+"/>
+    <text name="CP_help_page_courseGeneratorBaseFunctions_text" text="
+Basics:
+The first few values you see here are real basic stuff.
+- Work width: Courseplay automatically detects the working width for most tools, so you won't have to worry about this,
+but if automatic detection fails, you can set it manually. This setting has an impact on the overall course.
+- Field Margin: Positive values reduce field size to add a buffer around the worked area in case you have obstacles near the field border.
+Negative values enlarge worked area beyond the field boundary to cover up field borders that are not perfectly detected.
+- Number of headlands: The best way to keep your vehicles on the field while turning at the end of each row is to add headlands.
+The Number of the Headlands multiplied by the work width should be at least the total length of your vehicle plus the attached tool.
+- Start work on: As mentioned in the extended AI Menu, the field position is used to set the start or end position for
+the fieldwork course. You want to start working on the headland when harvesting, and work towards the middle of the field.
+Plowing, sowing and cultivating should start in the center of the field and work towards the headland.
+"/>
+    <text name="CP_help_page_courseGeneratorHeadland_text" text="
+Headland settings will only show up when you have set at least one headland.
+You'll have options for where to start on, corner settings, direction and overlap.
+Headlands are highly recommended to prevent tools leaving the field when turning.
+"/>
+    <text name="CP_help_page_courseGeneratorHeadlandFunctions_text" text="
+- Sharpen headland corners: Sharpen the corners of the headlands which are not rounded. Will force the vehicle to make a
+headland turn whenever the headland's curvature is less than the turning radius of the vehicle.
+- Number of round corners: Number of headlands, counting from the outermost one, that will have rounded corners. Rounded
+corners are based on the vehicle's turning radius, so for these headlands, the vehicle won't perform a turn maneuver in the corners.
+- Corner radius: Sets the radius for the round corners. If you know a following work tool have a minimum radius of 10, you may set this value to 10 for the course.
+- Headland direction: clockwise or counter-clockwise. This can be important for combines and harvesters, depending on
+which side the pipe or conveyor belt is.
+- Headland overlap: How much one headland overlaps with the next. This is to avoid missing fruit in some cases.
+"/>
+    <text name="CP_help_page_courseGeneratorCenter_text" text="
+The generator provides several different patterns to generate the course for the center of the field. The best pattern is
+usually determined by the job and the implements selected. The patterns were created based on feedback and information from
+our community.
+The simple up down pattern works almost every time for any tool. Other patterns may improve efficiency, such as using the
+Lands pattern when harvesting with a combine will keep the pipe out of the fruit for a more faster unloading.
+For choppers, racetrack can be a better choice for wider turns to make the work of the unloader easier.
+Spiral is a best for towed harvesters with an offset to keep the tool in the fruit and the tractor outside.
+"/>
+    <text name="CP_help_page_courseGeneratorCenterFunctions_text" text="
+- Field center: There are different modes on how your field center pattern should look like. The classic and most used one is up/down.
+Spiral, Racetrack and Lands have their own specific advantages over the others. Lands for example will have the combine's pipe point out of the fruit most of the time to easier unload them.
+- Center direction: For the spiral and lands patterns you can set here the direction, similar to the headland direction.
+- Even row width: If the center of a field have a total width that can't evenly be split over the work width of the tool, the first or last row will be narrower. You can use this setting to prevent this and make each row the same width (which will be less than the working width).
+- Row direction: automatic mostly finds the best direction, but sometimes the longest edge fits better. If you are not happy with either one, choose manual and set the direction manually.
+- Row angle: When the row direction is set to manual, this setting appears and will tell the generator the direction of the rows.
+
+These settings appear only for specific settings you have done before:
+- Rows to skip: Appears when field center is set to &quot;up/down&quot;. This is a very helpful option to accelerate your work, as vehicles can make wider turns and won't have to reverse when turning into the next row.
+- Rows per Land: Appears when field center is set to &quot;lands&quot;. This has only impact when the field center is set to lands and will tell the generator how many rows each land should have. The more rows, the fewer lands will be generated.
+- Spiral from inside: Appears when field center is set to &quot;spiral&quot;.
+- Number of circles: Appears when field center is set to &quot;racetrack&quot;.
+"/>
     <text name="CP_help_page_courseGeneratorCenterExampleUpdown_text" text=" up/down "/>
     <text name="CP_help_page_courseGeneratorCenterExampleLands_text" text=" lands "/>
     <text name="CP_help_page_courseGeneratorCenterExampleSpiral_text" text=" spiral "/>
     <text name="CP_help_page_courseGeneratorCenterExampleRacetrack_text" text=" racetrack "/>
-    <text name="CP_help_page_courseGeneratorIsland_text" text=" Driving arround the island is now only possible with a complete round arround it. Even in the new generator, limits for island too close to the field border. The work width of the tool is decisive if the island is too close or not. Like how many headlands do fit between the island and the field border. "/>
-    <text name="CP_help_page_courseGeneratorIslandFunctions_text" text=" - Island bypass: Turns on or off the bypass of the island, if an island is found. This does not work for custom fields! - Island headlands: The amount of rounds arround the island can now be set indipendantly from the headland setting. - Island headland direction: In which direction the driver drives arround the island, to not have strange direction changes. This can be tricky to set up as it depends on the field and the rest of the course. "/>
+    <text name="CP_help_page_courseGeneratorIsland_text" text="
+Courseplay will generate headlands around islands when island bypass is enabled, so when the course first encounters an island,
+it will make at least one full circle around it. You can set the number of headlands (thus the number of circles) around the island
+if you need more room for vehicles turning at the island. Keep in mind that the generator may decide to generate fewer
+headlands if the island is too close to the field boundary
+"/>
+    <text name="CP_help_page_courseGeneratorIslandFunctions_text" text="
+- Island bypass: Turns on or off the bypass of the island, if an island is found. This does not work for custom fields!
+- Island headlands: The number of rounds around the island can be set independently of the headland setting.
+- Island headland direction: In which direction the driver drives around the island, for instance, to make sure the combine's pipe is not in the fruit or to not have strange direction changes.
+"/>
     <text name="CP_help_page_courseGeneratorExpert_text" text=" Some settings are only visible, if you set the expert mode to active on the global courseplay settings. Before you play arround with those settings, you should make sure you know what the basic settings do. Some expert settings only work properly under some conditions.  - Multiple Tools: This setting is used when you want more then just one vehicle to work on your course. As this gets a bit more complicated, there is a separate help topic for it. - Field margin: This setting lets you move the field border in- or outwards of the original border. - Narrow field: Creates the headland only at two short edges of the field. In that case, it is not possible to keep your vehicle on the field on the longest edges at the headland. - Headland overlap: There is a default value that will always be used. This value can be changed with this setting. The overlap will be withing the field and won't overlap the field border. - Use base line edge: A completly new feature, what only works on specific fields. If you have a field with a long radial border and place the field marker near it, the center line will follow that border. IMPORTANT NOTE: Should the generated course not be perfect or even bad, the selected edge or the field will not work with this feature. There also won't be an Update for this! "/>
-    <text name="CP_help_page_courseGeneratorHeadland_title" text="Course generator headland"/>
-    <text name="CP_help_page_courseGeneratorCenter_title" text="Course generator center"/>
-    <text name="CP_help_page_courseGeneratorIsland_title" text="Course generator island"/>
-    <text name="CP_help_page_courseGeneratorExpert_title" text="Course generator expert"/>
+    <text name="CP_help_page_courseGeneratorHeadland_title" text="Course generator: headland"/>
+    <text name="CP_help_page_courseGeneratorCenter_title" text="Course generator: center"/>
+    <text name="CP_help_page_courseGeneratorIsland_title" text="Course generator: islands"/>
+    <text name="CP_help_page_courseGeneratorExpert_title" text="Course generator: expert settings"/>
     <text name="CP_help_page_courseManager_title" text="Course manager"/>
-    <text name="CP_help_page_courseManagerBase_text" text=" The course manager allows you to save courses and enables you to load the saved course later again. This is really important, when you want to have multiple workers driving the same course for convoy (multi tools). This feature also allows you to pickup the swath left behind by a combine or a windrower with a forage wagon or a baler.  The save location for the course files is: ..\My Games\FarmingSimulator2022\modSettings\FS22_Courseplay\Courses\Mapname.SampleModMap (or for vanilla e.g. MapUS). The course manager works differently from what you are used to in FS19. Courses are saved into folders, which will be displayed on the left. This means you would need at least one folder to start saving courses into.  Folders can simply created by the button at the bottom of the screen and entering a name. Courses are only saved localy for now. "/>
-    <text name="CP_help_page_courseManagerBaseFunctions_text" text=" When you have a course loaded, you can save it by clicking on the save course button and then on the folder. Then a pop up window will appear where you can enter the name of your course. The name and location can be changed later. To remove the course from your vehicle, click on 'Clear current course' button. For loading a course you would have to select the folder first, click on the load course button and then simply clicking on the course you want to load. Clicking on change mode activates the edit mode of the course manager. "/>
-    <text name="CP_help_page_courseManagerEdit_text" text=" With the edit mode is active you have these options: - Moving a course into another directory. - Deleting courses or directories. - Renaming courses or directories. "/>
-    <text name="CP_help_page_courseManagerEditFunctions_text" text=" For moving a course:    1) Click on the move button at the bottom of the screen.   2) Click on the course you want to move.   3) Click on the directory where you want the course moved to. For renaming you simply have to click the rename button and after that the directory or course. Then just type in the new name. For deleting a course or directory click on the delete button and after that the folder or course you want to delete. Directories must be empty if you want to delete them. "/>
+    <text name="CP_help_page_courseManagerBase_text" text="
+The course manager allows you to save courses and enables you to load the saved course later again.
+This is really important, when you want to have multiple workers driving the same course for convoy (multi tools).
+This feature also allows you to pick up the swath left behind by a combine or a windrower with a forage wagon or a baler.
+
+The save location for the course files is: ..\My Games\FarmingSimulator2025\modSettings\FS25_Courseplay\Courses\Mapname.SampleModMap (or for vanilla e.g. MapUS).
+The course manager works differently from what you are used to in FS19.
+Courses are saved into folders, which will be displayed on the left. This means you would need at least one folder to start saving courses into. 
+Folders can simply be created by the button at the bottom of the screen and entering a name.
+Courses are only saved locally for now.
+"/>
+    <text name="CP_help_page_courseManagerBaseFunctions_text" text="
+When you have a course loaded, you can save it by selecting a folder and then clicking on the save course button. Then a pop up window will appear where you can enter the name of your course.
+The name and location can be changed later.
+To remove the course from your vehicle, click on 'Clear current course' button.
+For loading a course you would have to select the folder first, then select the course and then simply clicking on the load course button.
+Clicking on change mode activates the edit mode of the course manager.
+"/>
+    <text name="CP_help_page_courseManagerEdit_text" text="
+When the edit mode is active you have these options:
+- Moving a course into another directory.
+- Deleting courses or directories.
+- Renaming courses or directories.
+"/>
+    <text name="CP_help_page_courseManagerEditFunctions_text" text="
+For moving a course: 
+  1) Click on the move button at the bottom of the screen.
+  2) Click on the course you want to move.
+  3) Click on the directory where you want the course moved to.
+For renaming you simply have to click the rename button and after that the directory or course. Then just type in the new name.
+For deleting a course or directory click on the delete button and after that the folder or course you want to delete.
+Directories must be empty if you want to delete them.
+"/>
     <text name="CP_help_page_minihud_title" text="ミニHUD"/>
     <text name="CP_help_page_minihud_general_title" text="General"/>
-    <text name="CP_help_page_minihud_general_text" text=" A: Hold the left mouse button on the headline to drag the HUD to a position you like. On the right side, the installed version is shown and the X will close the HUD with a mouse click. B: Click on the Courseplay icon to access the global settings. C: At this position the name of your vehicle is displayed. Clicking on it will get you to the vehicle settings menu. D: These symbols are to: (1) delete the currently loaded course, (2a) toggle how the course will be displayed, (2b) if no course is loaded, a record button is shown to record a field border course, (3) to start or stop the helper. E: This target icon has different options depending on the selected mode, it opens the AI Menu with the job and be able to place marker and additional settings for the job. On the left side of the icon, with a fieldwork running, the remaining time of the course is shown. F: Click on the text to toggle the available modes for your current tools. G: The settings shown under this line depend on the current job. These will be explained with the following pictures. "/>
+    <text name="CP_help_page_minihud_general_text" text="
+A: Hold the left mouse button on the headline to drag the HUD to a position you like. On the right side, the installed version is shown and the X will close the HUD with a mouse click.
+B: Click on the Courseplay icon to access the global settings.
+C: At this position the name of your vehicle is displayed. Clicking on it will get you to the vehicle settings menu.
+D: These symbols are to: (1) delete the currently loaded course, (2a) toggle how the course will be displayed, (2b) if no course is loaded, a record button is shown to record a field border course, (3) to start or stop the helper.
+E: This target icon has different options depending on the selected mode, it opens the AI Menu with the job and be able to place marker and additional settings for the job. On the left side of the icon, with a fieldwork running, the remaining time of the course is shown.
+F: Click on the text to toggle the available modes for your current tools.
+G: The settings shown under this line depend on the current job. These will be explained with the following pictures.
+"/>
     <text name="CP_help_page_minihud_fieldwork_title" text="Fieldwork"/>
-    <text name="CP_help_page_minihud_fieldwork_text" text=" A: Click to select where to the start the work. If a multitool course is loaded, on the right side you can select the lane. B: Displays the name of the loaded course. If you just generated a course, it shows 'temporary course'. On the right side you'll see the current/total waypoints once the job is started. C: Clicking on the text will recalculate the working width, or you can set it manually on the right by clicking +/-, or with the mouse wheel over the number. D: Some tools need an offset to the side. Courseplay will calculate it automatically when clicking on the text, or you can change it manually just like the working width. E: Use the symbol on the right side to copy the current course to the clipboard. The name of the copied course is then shown on the left. You can load the copied course into another vehicle which has no course yet. To remove the course from the clipboard, click on the remove symbol. "/>
+    <text name="CP_help_page_minihud_fieldwork_text" text="
+A: Click to select where to the start the work. If a multitool course is loaded, you can select the lane on the right side.
+B: Displays the name of the loaded course. If you just generated a course, it shows 'temporary course'. On the right side you'll see the current/total waypoints once the job is started.
+C: Clicking on the text will recalculate the working width, or you can set it manually on the right by clicking +/-, or with the mouse wheel over the number.
+D: Some tools need an offset to the side. Courseplay will calculate it automatically when clicking on the text, or you can change it manually just like the working width.
+E: Use the symbol on the right side to copy the current course to the clipboard. The name of the copied course is then shown on the left. You can load the copied course into another vehicle which has no course yet. To remove the course from the clipboard, click on the remove symbol.
+"/>
     <text name="CP_help_page_minihud_combineunload_title" text="Combine unloader"/>
-    <text name="CP_help_page_minihud_combineunload_text" text=" A: Select what type of vehicle should the worker unload. This is useful if you have different types, like a combine and a loader such as the ROPA Maus working on the same field. B: Set the fill level (40% - 100%) the worker should drive to the unload site. Click the +/- or use the scroll wheel over the number to change. C: Sometimes the position of the unloader under the pipe is less than perfect. This may be due to the trailer or the pipe of the harvester, sometimes caused by the slope of the field. You can manually correct the distance to the harvester here. D: Same as above, but here you can adjust the position of the unloader relative to the pipe to the front or to the rear. E: Similar to copying a course, here you can copy the marker positions to another vehicle. "/>
+    <text name="CP_help_page_minihud_combineunload_text" text="
+A: Select what type of vehicle should the worker unload. This is useful if you have different types, like a combine and a loader such as the ROPA Maus working on the same field.
+B: Set the fill level (40% - 100%) the worker should drive to the unload site. Click the +/- or use the scroll wheel over the number to change.
+C: Sometimes the position of the unloader under the pipe is less than perfect. This may be due to the trailer or the pipe of the harvester, sometimes caused by the slope of the field. You can manually correct the distance to the harvester here.
+D: Same as above, but here you can adjust the position of the unloader relative to the pipe to the front or to the rear.
+E: Similar to copying a course, here you can copy the marker positions to another vehicle.
+"/>
     <text name="CP_help_page_minihud_balecollect_title" text="Bale collect/wrap"/>
-    <text name="CP_help_page_minihud_balecollect_text" text=" A: Remaining bales on the field. B: Type of the bales to collect/wrap. C: Offset between the tractor's centerline and the loader arm's centerline. You may need to adjust this for bigger tractors (e.g. with wider tires). "/>
+    <text name="CP_help_page_minihud_balecollect_text" text="
+A: Remaining bales on the field.
+B: Type of the bales to collect/wrap.
+C: Offset between the tractor's centerline and the loader arm's centerline. You may need to adjust this for bigger tractors (e.g. with wider tires).
+"/>
     <text name="CP_help_page_minihud_siloloader_title" text="Silo loader"/>
-    <text name="CP_help_page_minihud_siloloader_text" text=" A: Remaining size of the heap in liters. B: Working width, same as with fieldwork job. C: Courseplay needs the exact height of the bucket above ground set correctly. Since this height can be different for each tool, you can check and adjust it with this setting. D: Just like with the unloader, you can copy the marker positions to another vehicle. "/>
+    <text name="CP_help_page_minihud_siloloader_text" text="
+A: Remaining size of the heap in liters.
+B: Working width, same as with fieldwork job.
+C: Courseplay needs the exact height of the bucket above ground set correctly. Since this height can be different for each tool, you can check and adjust it with this setting.
+D: Just like with the unloader, you can copy the marker positions to another vehicle.
+"/>
     <text name="CP_help_page_minihud_siloworker_title" text="Silo worker"/>
     <text name="CP_help_page_minihud_siloworker_text" text=" A: Similar to the silo loader, the height of the leveler is critical. You can adjust it here. B: Shows the progress of the compacting. Clicking on it, toggles the option to stop the driver when reached full compacting. C: You can change the working width when needed here. D: This setting tells the worker to wait in the silo or at a selected parking position when an unloader approaches the silo. "/>
     <text name="CP_help_page_customField_title" text="カスタムフィールド"/>
     <text name="CP_help_page_customFieldRecord_text" text=" カスタムフィールドを作成するには、2つの方法があります。 1つ目はHUDのレコード機能を使う方法です。 レコードを開始し、フィールドの境界線を記録します。 完了したら、もう一度ボタンを押すと、保存するかどうか尋ねられます。 "/>
     <text name="CP_help_page_customFieldDone_text" text=" AIメニューを見ると、レコードしたフィールドの境界線が表示されます。 名前をクリックすると、削除するか、名前を変更するかのオプションが表示されます。 "/>
-    <text name="CP_help_page_customFieldDraw_text" text=" The second option is to draw the custom field on the map of the CP AI menu. To start the drawing, hit they button on the bottom left corner or hit corresponding key. After that a text appears on the top of your screen. Start by clicking the right mouse button for setting the start position. By holding the shift key, the line will be set straight in 90° angles. The next clicks will create lines to the previous click. Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further. You don't need to draw the last line to the start, as it gets generated automatically straight to the start. "/>
+    <text name="CP_help_page_customFieldDraw_text" text="
+The second option is to draw the custom field on the map of the CP AI menu.
+To start the drawing, click the button in the bottom-left corner or press the corresponding key.
+After that a text appears on the top of your screen.
+Start by clicking the right mouse button for setting the start position.
+By holding the shift key, the line will be set straight in 90° angles.
+The next clicks will create lines to the previous click.
+Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further.
+You don't need to draw the last line to the start, as it gets generated automatically straight to the start.
+"/>
     <text name="CP_help_page_multiConvoy_title" text="Multitool and Convoy"/>
-    <text name="CP_help_page_multitoolBasic_text" text=" It is possible to have up to 5 vehicles working together on the same field in a convoy (also called multi tools course). "/>
-    <text name="CP_help_page_multitoolFunction_text" text=" Once a multi tool course is loaded you will need to select the lane for the driver. Those lanes are always named the same: left(2), left(1), center, right(1), right(2). 2 vehicles will have left(1) and right(1), 4 will have left(2) and right(2). With 3 or 5 vehicles you will also gain the center option. "/>
-    <text name="CP_help_page_convoyBasic_text" text=" The convoy only works if the vehicles have the same multi tool course with the same name loaded. They will automatically keep a small distance towards the vehicle in front of. Additionally the convoy feature also gets applied when for example a baler is driving behind a combine on the same course. "/>
-    <text name="CP_help_page_convoyFunction_text" text=" The convoy distance vehicle setting changes the distance between the vehicles. The distance of all vehicles with the same course name will be automatically set to the highest value of all vehicles in the convoy.   "/>
+    <text name="CP_help_page_multitoolBasic_text" text="
+It is possible to have up to 5 vehicles working together on the same field in a group (also called multi tools course).
+You can switch the position (lane) of the vehicle in the group on the HUD (left-center-right).
+"/>
+    <text name="CP_help_page_multitoolFunction_text" text="
+Once a multi tool course is loaded you will need to select the position (lane) for the driver.
+Those lanes are always named the same:
+left(2), left(1), center, right(1), right(2).
+2 vehicles have left(1) and right(1), 4 have left(2) and right(2) as well.
+With 3 or 5 vehicles there is a center option as well.
+Selecting a different lane also updates the course display to show the actual course for that vehicle.
+"/>
+    <text name="CP_help_page_convoyBasic_text" text="
+The convoy only works if the vehicles have the same multi tool course with the same name loaded.
+They will automatically keep a small distance towards the vehicle in front of.
+Additionally, the convoy feature also gets applied when for example a baler is driving behind a combine on the same course.
+"/>
+    <text name="CP_help_page_convoyFunction_text" text="
+The convoy distance vehicle setting changes the distance between the vehicles.
+The distance of all vehicles with the same course name will be automatically set to the highest value of all vehicles in the convoy.
+"/>
     <text name="CP_help_page_wrapCollect_title" text="Bale wrapping and collecting"/>
-    <text name="CP_help_page_wrapCollectBasic_text" text=" Wrapping and collecting bales can be done in two different ways. The first one is to load the same course you used for your baler and let the wrapper or collector run that course. However this can be tricky, as some bales love to roll or fly off the path. At this point, our wrap and collect job type can help as it doesn't need a course. Stay on the field and just start the driver from the HUD with wrap/collect bales or use the AI Map to send him to a field to start the job. "/>
-    <text name="CP_help_page_wrapBasic_text" text=" Wrapping bales is very simple. Load a course of your baler and start like any other Fieldwork Job, or without a course, start it with bale wrapping/collecting from the HUD or the AI Menu. "/>
-    <text name="CP_help_page_wrapFunction_text" text=" When using a course, the helper drives with a preset offset so the wrappers pickup is in the middle of the course. Without a course, the Courseplay scans the field for unwrapped bales and uses the pathfinder to find a way to the best closest bale to wrap. Automatic backing up if a bale is in front of the vehicle or if we are too close to the field border should prevent accidents. "/>
-    <text name="CP_help_page_collectBasic_text" text=" Collecting bales works kinda the same, with or without a course. When the collector is full, it will stop the work and tells the user it needs to be unloaded. If you have AutoDrive installed you can use it to run an unload the bale collector automatically. "/>
-    <text name="CP_help_page_symetricLaneChange_title" text="Symetric lange change"/>
-    <text name="CP_help_page_symetricLaneChangeBasic_text" text=" Symmetric lane change is used in multitool courses and tells the driver in which lane he has to drive after the turn. This is a bit hard to understand so let's have a look at two examples. "/>
-    <text name="CP_help_page_symetricLaneChangeExampleOff_text" text=" When the symmetric lane change is turned off, the vehicle stays on it's offset lane. That means he always drives left or right from the course. This ensures, that the helpers are not driving alongside each other. There won't be a risk of on conflict with another driver. "/>
-    <text name="CP_help_page_symetricLaneChangeExampleOn_text" text=" If symmetric lane change is turned on, left and right will be exchanged (but not shown in the HUD). Vehicles can conflict with each other, when they drive towards each other. What is the advantage of symmetric lange change then ? If you have a look at the order of the lanes, from left to right, it will be clear: Without symetric change: left, right, left, right - it is almost like skipping a lane. With symetric change: left, right, right, left - from left to right, one lane after the other. In the example with the Combine it means, no Combine will have fruit left and right of its lane. "/>
+    <text name="CP_help_page_wrapCollectBasic_text" text="
+Wrapping and collecting bales can be done in two different ways.
+The first one is to load the same course you used for your baler and let the wrapper or collector run that course.
+However, this can be tricky, as some bales love to roll or fly off the path.
+At this point, our wrap and collect job type can help as it doesn't need a course.
+With the target-icon on the HUD, you need to select the field, where you want to collect or wrap the bales. After that you can start the driver near the field.
+You can also use the AI Map to send him to a field to start the job.
+The counter on the HUD shows the remaining bales on the field since the last scan. CP will only scan the field for bales when it really has to for performance reasons.
+"/>
+    <text name="CP_help_page_wrapBasic_text" text="
+Wrapping bales is very simple. Load a course of your baler and start like any other Fieldwork Job, or without a course,
+start it with bale wrapping/collecting from the HUD or the AI Menu.
+"/>
+    <text name="CP_help_page_wrapFunction_text" text="
+When using a course, the helper drives with a preset offset so the wrappers pickup is in the middle of the course.
+Without a course, the Courseplay scans the field for unwrapped bales and uses the pathfinder to find a way to
+the best closest bale to wrap.
+Automatic backing up if a bale is in front of the vehicle or if we are too close to the field border should prevent accidents.
+"/>
+    <text name="CP_help_page_collectBasic_text" text="
+Collecting bales works kinda the same, with or without a course.
+When the collector is full, it will stop the work and tells the user it needs to be unloaded. If you have AutoDrive
+installed you can use it to run and unload the bale collector automatically.
+"/>
+    <text name="CP_help_page_symetricLaneChange_title" text="Lane switch"/>
+    <text name="CP_help_page_symetricLaneChangeBasic_text" text="
+Lane switching is used on multitool courses and tells the helper, in which lane he should drive after the turn.
+With lane switch active, the vehicle changes the side after each turn.
+This is a bit hard to understand so let's have a look at two examples.
+"/>
+    <text name="CP_help_page_symetricLaneChangeExampleOff_text" text="
+If switching lanes is turned off, the vehicle stays on the same side during the entire course where it was started.
+If it started on the leftmost lane, it will always stay in the leftmost lane. This avoids conflicts with other drivers,
+but vehicles on the inside of the turn (leftmost for left turns, rightmost for right turns) will have to make tighter
+turns as they continue on the adjacent lane.
+"/>
+    <text name="CP_help_page_symetricLaneChangeExampleOn_text" text="
+If switching lanes is active, for example for two vehicles, vehicle A left and vehicle B right, after then turn the lanes are switched.
+That means A is then on the right and B is then on the left.
+The advantage is that all vehicles have the same turn width and therefore the same distance to drive.
+For combines this setting is important, as it makes sure the pipe stays out of the fruit and won't reach in another lane.
+Disadvantage is that vehicles have a chance to collide with each other when they drive towards each other on nearby lanes.
+
+If you have a look at the order of the lanes, from left to right, it will be clear:
+Without symmetric change: left, right, left, right - it is almost like skipping a lane.
+With symmetric change: left, right, right, left - from left to right, one lane after the other.
+In the example with the Combine it means, no Combine will have fruit left and right of its lane.
+"/>
     <text name="CP_help_page_infoPanel_title" text="Info panel"/>
-    <text name="CP_help_page_infoPanelBasic_text" text=" This is our Info Panel, it can be moved arround with the mouse courser, just like our Mini HUD. Beside the name and the version of our Mod, it also shows status inforamtions about the cp drivers. While hovering the status message, the name of the vehicle will be displayed. By clicking on it, you can jump directly into the vehicle. "/>
-    <text name="CP_help_page_infoPanelMsg_text" text=" The Informations are the following: - Helper is stuck - Blocked by an object - Should be refueled - Needs to be refueled - Needs to be repaired - Needs to be refilled - Needs to be unloaded - Finished work - Ouf of money - Waiting for rain to finish "/>
+    <text name="CP_help_page_infoPanelBasic_text" text="
+This is our info panel, it can be moved around with the mouse cursor, just like our mini HUD.
+Besides the name and the version of our mod, it also shows status information about the Courseplay drivers.
+While hovering the status message, the name of the vehicle will be displayed.
+By clicking on it, you can jump directly into the vehicle.
+"/>
+    <text name="CP_help_page_infoPanelMsg_text" text="
+The status messages are:
+- Helper is stuck
+- Blocked by an object
+- Should be refueled
+- Needs to be refueled
+- Needs to be repaired
+- Needs to be refilled
+- Needs to be unloaded
+- Finished work
+- Driving to combine
+- Driving to trailer
+- Ouf of money
+- Waiting for rain to finish
+- Waiting for snow to disappear
+- Waiting on unloader
+- Left the course, stopped
+- Wrong bale type
+- No path found
+- Tipping to ground not possible
+- Cutter not supported
+- Cutter attaching deactivated
+- Wrong season for fruit
+- Wrong fruit for mission selected
+- Pallets are full
+- No pallets
+"/>
     <text name="CP_help_page_vineWork_title" text="Vine work"/>
-    <text name="CP_help_page_vineWorkConditions_text" text=" Working on vines is a bit more complex then working on a normal field. To have the best result, the vines should all be next to each other within the default grid. The end and start of each vine, should also be approximately the same length. If the vines are on an existing field, you can open the generator the direct way like normal. If they are not on a field, you have to go over the AI Menu and place the field marker on the vines. "/>
-    <text name="CP_help_page_vineWorkGenerator_text" text=" The generator for vines has less options. Depending on the tool, you have to choose to work on the vines or beside the vines. E.g. the default harvester needs to drive and work on the vine.      The pre-pruner needs to drive left from the vines but works on the vine, so you have to choose to work on the vine, but drive with an offset.      Sprayers need to drive next to the vines and need to skip one row, since it sprays to the left and the right. "/>
-    <text name="CP_help_page_vineWorkHarvester_text" text=" A vine course should be generated on the vines, as it got to drive and work on the vines. "/>
-    <text name="CP_help_page_vineWorkPruner_text" text=" The pre-pruner works on the vines, so the course have to be generated on the vines. The Tools comes with an offset for the tractor, so the tractor drives between the vines. "/>
-    <text name="CP_help_page_vineWorkSprayer_text" text=" The sprayer works next to the vines so it has to drive either left or right from the vines. Since the sprayer can work on the left and right vines at the same time, we can skip a row. "/>
+    <text name="CP_help_page_vineWorkConditions_text" text="
+Working on vines is a bit more complex than working on a normal field.
+To have the best result, the vines should all be next to each other within the default grid.
+The end and start of each vine, should also be approximately the same length.
+If the vines are on an existing field, you can open the generator the direct way like normal.
+If they are not on a field, you have to go over the AI Menu and place the field marker on the vines.
+"/>
+    <text name="CP_help_page_vineWorkGenerator_text" text="
+The generator for vines has fewer options.
+Depending on the tool, you have to choose to work on the vines or beside the vines.
+E.g. the default harvester needs to drive and work on the vine.
+     The pre-pruner needs to drive left from the vines but works on the vine, so you have to choose to work on the vine, but drive with an offset.
+     Sprayers need to drive next to the vines and need to skip one row, since it sprays to the left and the right.
+"/>
+    <text name="CP_help_page_vineWorkHarvester_text" text="
+A vine course should be generated on the vines, as it got to drive and work on the vines.
+"/>
+    <text name="CP_help_page_vineWorkPruner_text" text="
+The pre-pruner works on the vines, so the course has to be generated on the vines.
+The tool comes with an offset for the tractor, so the tractor drives between the vines.
+"/>
+    <text name="CP_help_page_vineWorkSprayer_text" text="
+The sprayer works next to the vines, so it has to drive either left or right from the vines.
+Since the sprayer can work on the left and right vines at the same time, we can skip a row.
+"/>
     <text name="CP_help_page_editor_title" text="Course editor"/>
-    <text name="CP_help_page_editorGeneral_text" text=" The course editor can be used to edit courses and custom fields. The loaded courses will be saved/overritten automatically, when the editor is closed.  1) Editing a custom field can be done with a selected field on the ai menu page. 2) Editing a course can be done in the course manager.     There you can edit a saved course, but be sure you cleared the currently loaded course from the vehicle.  Editing of course should only be done, when the course generator can't produce a good enough course. Incorrect editing might couse problems for the cp driver, as the waypoints have hidden attributes. "/>
-    <text name="CP_help_page_editorBasic_text" text=" Under the basic category are: 1) The move brush moves a hovered waypoint to the brush position. 2) The insert brush can insert waypoints ahead or behind of a selected waypoint.  Deleting of waypoints can be done with the red delete button. "/>
-    <text name="CP_help_page_editorAdvanced_text" text=" Under the advanced category are: 1) A brush to move multiple waypoints in between to selected waypoints. 2) A brush to insert a curve of waypoints between to selected waypoints. 3) A brush to set the turn attribute of a waypoint(only with a course and not a custom field). "/>
+    <text name="CP_help_page_editorGeneral_text" text="
+The course editor can be used to edit courses and custom fields.
+The loaded courses will be saved/overwritten automatically, when the editor is closed.
+
+1) Editing a custom field can be done by selecting one on the ai menu page and clicking on edit custom field.
+2) Editing a course can be done in the course manager by selecting it and clicking on open course editor. 
+   This only works with saved courses. Make sure no course is loaded in the vehicle.
+
+Editing of courses should only be done, when the course generator couldn't produce a good enough course.
+Incorrect editing might cause problems for the driver, as the waypoints have hidden attributes.
+"/>
+    <text name="CP_help_page_editorBasic_text" text="
+Under the basic category are:
+1) Moving of a grabbed waypoint.
+2) Inserting waypoints ahead or behind of the waypoint that you click on.
+
+Deleting of waypoints can be done with the red delete button.
+"/>
+    <text name="CP_help_page_editorAdvanced_text" text="
+Under the advanced category are:
+1) A brush to set the turn attribute of a waypoint (only with a course and not a custom field).
+Clicking multiple times on the waypoint will toggle between &quot;normal&quot; (orange), &quot;turn start&quot; (green) and &quot;turn end&quot; (red).
+
+2) A brush to move multiple waypoints in between to selected waypoints.
+To do this, you mark 2 Waypoints with the left mouse button, then by holding the left mouse button, you can move all waypoints in between including the marked ones.
+To unmark the waypoints, click the right mouse button.
+
+3) A brush to insert a curve of waypoints between two selected waypoints.
+Just like moving more waypoints, mark 2 waypoints, then hold the left mouse button and move the mouse.
+Attention: As soon as you release the mouse button, the waypoints will be set, this can't be undone! (of course you can delete those waypoints.)
+"/>
     <text name="CP_help_page_unloader_title" text="Harvester unloader"/>
-    <text name="CP_help_page_unloaderGeneral_text" text=" The unloader mode of Courseplay works with combines, harvesters and towed harvesters driven by Courseplay. It does not work with choppers. You can either use a regular trailer or an auger wagon to unload a combine. To empty trailers, you can use the Giants Helper or AutoDrive. Starting the unloader requires a few things: - You need to have a single trailer or auger wagon attached. Multiple trailers are not supported. - Use the Target Icon on the HUD to select the field being harvested. The unloader will unload all Courseplay driven harvesters working on that field. - You must be on the field or within 20 meters of the field to start the unloader.  Unloaders have only a few settings you can tweak: - You can set the fill level at which the unloader will consider itself full. This is to avoid waiting for a combine to call with a trailer almost full. - You can use the offsets in the HUD to adjust the position of the unloader under the harvester's pipe.  "/>
+    <text name="CP_help_page_unloaderGeneral_text" text="
+The unloader mode of Courseplay works with combines, harvesters, choppers and towed harvesters driven by Courseplay.
+You can either use a regular trailer or an auger wagon to unload a combine.
+To empty trailers, you can use the Giants Helper or AutoDrive.
+Starting the unloader requires a few things:
+- You need to have a single trailer or auger wagon attached. Multiple trailers are not supported.
+- Use the Target Icon on the HUD to select the field being harvested. The unloader will unload all Courseplay driven harvesters working on that field.
+- You must be on the field or within 20 meters of the field to start the unloader.
+
+Unloaders have only a few settings you can tweak:
+- You can set the fill level at which the unloader will consider itself full. This
+is to avoid waiting for a combine to call with a trailer almost full.
+- You can use the offsets in the HUD to adjust the position of the unloader under the harvester's pipe.
+
+"/>
     <text name="CP_help_page_unloaderTrailer_title" text="Using trailers"/>
-    <text name="CP_help_page_unloaderTrailer_text" text=" If you use a trailer to unload, there are two ways to transport your harvest to a silo or to a selling point: the Giants helper or AutoDrive. You can either use the AI Menu and create a Job, then by activating the Giants helper function and unload target at the bottom of the list, or by activation of the wheel icon on the HUD. In the latter case, you have to choose the unload station after the wheel icon turns blue.  Emptying a trailer with AutoDrive works the same as using a loading wagon, check out the AutoDrive Tutorials on the Internet. "/>
+    <text name="CP_help_page_unloaderTrailer_text" text="
+If you use a trailer to unload, there are two ways to transport your harvest to a silo or to a selling point: the Giants helper
+or AutoDrive.
+You can either use the AI Menu and create a Job, then by activating the Giants helper function and unload target at the
+bottom of the list, or by activation of the wheel icon on the HUD.
+In the latter case, you have to choose the unload station after the wheel icon turns blue.
+
+Emptying a trailer with AutoDrive works the same as using a loading wagon, check out the AutoDrive Tutorials on the Internet.
+"/>
     <text name="CP_help_page_unloaderAuger_title" text="Using auger wagons"/>
-    <text name="CP_help_page_unloaderAuger_text" text=" Auger wagons are very simple to use. Just like with trailers, you use the target icon to choose the field where you want to unload a combine or harvester. To start the unloader, place it again on the field or within 20 meters of the field. If the auger wagon is full, it automatically looks for a trailer on or near the field to overload into it. In case the trailer is full and the auger wagon still not empty, it will look for another trailer to unload to. Is no trailer available, it will continue to unload the combine. "/>
+    <text name="CP_help_page_unloaderAuger_text" text="
+Auger wagons are very simple to use.
+Just like with trailers, you use the target icon to choose the field where you want to unload a combine or harvester.
+To start the unloader, place it again on the field or within 20 meters of the field.
+If the auger wagon is full, it automatically looks for a trailer on or near the field to overload into it.
+In case the trailer is full and the auger wagon still not empty, it will look for another trailer to unload to.
+If no trailer is available, it will continue to unload the combine.
+"/>
     <text name="CP_help_page_unloaderFieldUnload_title" text="Unload on the field"/>
-    <text name="CP_help_page_unloaderFieldUnload_text" text=" The unloading position can be selected with the unload marker. The position needs to be on the same field or near the field edge. If the marker points to an already existing heap,  then this heap is used to unload to. The direction of the marker is used for the unload direction. Additionally for trailers a tipside needs to be selected. "/>
+    <text name="CP_help_page_unloaderFieldUnload_text" text="
+The unloading position can be selected with the unload marker.
+Unloading on the field must be activated.
+The position needs to be on the same field or near the field edge.
+If the marker points to an already existing heap, 
+then this heap is used to unload to.
+The direction of the marker is used for the unload direction.
+With some trailers the tip side can be switched between the back and the grain door.
+"/>
     <text name="CP_help_page_bunker_title" text="Bunker silo worker"/>
-    <text name="CP_help_page_bunkerGeneral_text" text=" Courseplay is able to compact or distribute chaff in a bunker silo or push chaff in a wedge silo. Compacting is possible without any special tool, with a roller, weight or just the vehicle. For distribution, there are special tools. (e.g. der Fliegel DUO). For wedge silos, a shield is used to push the chaff to the back of the silo. "/>
-    <text name="CP_help_page_bunkerBasic_text" text=" If the vehicle has a distributor or shield attached, the Silo mode is preselected. With only a weight or a roller attached you toggle through the starting point until the mode appears. Beside the working width, you can also select the direction the driver should drive into the silo. With a shield attached, the direction is selected automatically. Use the target icon on the HUD to select the silo on the AI Map. If will be shown with blue lines and lights up white if it is selected. The parking position is set with the marker &quot;parking position&quot; wich can also be used to drive there with the Giants helper before starting the actual work. "/>
+    <text name="CP_help_page_bunkerGeneral_text" text="
+Courseplay is able to compact or distribute chaff in a bunker silo or push chaff in a wedge silo.
+Compacting is possible without any special tool, with a roller, weight or just the vehicle.
+For distribution, there are special tools (e.g. Fliegl DUO).
+For wedge silos, a shield is used to push the chaff to the back of the silo.
+"/>
+    <text name="CP_help_page_bunkerBasic_text" text="
+If the vehicle has a distributor or shield attached, the Silo mode is preselected. With only a weight or a roller attached
+you toggle through the starting point until the mode appears.
+Beside the working width, you can also select the direction the driver should drive into the silo. With a shield attached,
+the direction is selected automatically.
+Use the target icon on the HUD to select the silo on the AI Map. It will be shown with blue lines and lights up white if it is selected.
+The parking position is set with the marker &quot;parking position&quot; which can also be used to drive there with the Giants helper
+before starting the actual work.
+"/>
     <text name="CP_help_page_siloLoader_title" text="Silo loading"/>
-    <text name="CP_help_page_siloLoaderGeneral_text" text=" With this job it's possible to load from heaps on or near the field. Additionally it's possible to load from a bunker silo. The loader can be unloaded with an Courseplay unloader. "/>
-    <text name="CP_help_page_siloLoaderBasic_text" text=" To start the loading-marker on the AI menu needs to be set. The marker detects heaps or silos and highlights them on the map. Now it's possible to start the helper. "/>
-    <text name="CP_help_page_shovelLoader_title" text="Wheelloader Driver"/>
-    <text name="CP_help_page_shovelLoaderGeneral_text" text=" This mode enables wheel loader and tractors with a front loader.  With a shovel attached a heap can be picked up from the ground or loading from a bunker silo can be accomplished. The picked up fill level can be unloaded automatically into a nearby trailer or a selected unloading station like a BGA. The shovel will automatically be moved to the correct positions for loading, unloading and so on. In case the mode is not directly visable on the hud, you can toggle the &quot;start position&quot; until the shovel mode appears.  The target icon on the hud can be used to open the AI map to select the loading and the unloading targets. The hud also shows the leftover fill level of the heap or silo, while the helper is working. If the loading target is a bunker silo, then the work width might need to be adjusted to avoid hitting the side walls of the silo.  The hight offset setting is used to adjust the hight above the ground, as not all shovel can calculated correctly.  This should be checked, if the shovel is to low for loading and the driver can't turn anymore or the shovel is to high and fill level is missed to the ground. If the value gets changed, the shovel will automatically move to the loading position to show the impact of the offset. To reset the offset you need to click on the settings text in the hud. The value can be adjusted from +1 to -1 in 0.1 setps.  Shovels with a silage grab will open and close automatically for loading and unloading. The shovel to shred sugar beets is completly functional as well. "/>
-    <text name="CP_help_page_shovelLoaderBasic_text" text=" To start a wheel loader helper, you need to set the load and unload positions by clicking the target icon on the hud. The loading position works the same like the one from the loader mode. A blue square will be created arround the heap.  The unloading position depends if you want to unload into a trailer or into an unloading station. If unloading into the trailer is selected, then the area where the trailer will be parked needs to be selected on the AI Menu. The helper will drive to any parked trailer in the area. The direction of the marker has no real meaning. If you want to unload into an unloading station, you need to switch the target and then mark the trigger with the unloading position. "/>
-    <text name="CP_help_page_shovelLoaderTrigger_text" text=" Selecting a trigger does look a bit complicated at first, but in reality it is really easy. Every building can have more then one trigger so you have to choose the one you want to unload to. All available triggers will be shown with an orange cross on the AI Map. To select one place the middle of the round marker on the middle of the cross. The driection of the arrow tells the helper from which direction he will approach the trigger for unloading. Now your selection should look similar to the image. "/>
+    <text name="CP_help_page_siloLoaderGeneral_text" text="
+You can use this job with a Ropa Maus or similar to pick up heaps on or near the field and unload into a Courseplay unloader.
+Additionally, it's possible to load from a bunker silo.
+
+If you let Courseplay drive directly to the heap, it unfolds in a default position to load the heap.
+In case this position doesn't fit for your environment, you can stop the driver, change the position of the arm like normal and start the driver again.
+Keep in mind that the automatic unloading with CP goes in the same direction as the loader. Keep some space for the unloader to bypass the loader at the side.
+"/>
+    <text name="CP_help_page_siloLoaderBasic_text" text="
+To start, the loading marker on the AI menu needs to be set.
+The marker detects heaps or silos and highlights them on the map.
+Now it's possible to start the helper.
+"/>
+    <text name="CP_help_page_shovelLoader_title" text="Wheel loader/Front loader"/>
+    <text name="CP_help_page_shovelLoaderGeneral_text" text="
+This mode enables the use of wheel loaders and tractors with a front loader. 
+With a shovel attached a heap can be picked up from the ground or loading from a bunker silo can be accomplished.
+The picked up fill level can be unloaded automatically into a nearby trailer or a selected unloading station like a BGA.
+The shovel will automatically be moved to the correct positions for loading, unloading and so on.
+In case the mode is not directly visible on the HUD, you can toggle the &quot;start position&quot; until the shovel mode appears.
+
+The target icon on the HUD can be used to open the AI map to select the loading and the unloading targets.
+The HUD also shows the leftover fill level of the heap or silo, while the helper is working.
+If the loading target is a bunker silo, then the work width might need to be adjusted to avoid hitting the side walls of the silo.
+
+The height offset setting is used to adjust the height above the ground, as not all shovels can be calculated correctly. 
+This should be checked, if the shovel is too low for loading and the driver can't turn anymore or the shovel is too high and fill level is missed to the ground.
+If the value gets changed, the shovel will automatically move to the loading position to show the impact of the offset.
+To reset the offset you need to click on the settings text in the HUD. The value can be adjusted from +1 to -1 in 0.1 setps.
+
+Shovels with a silage grab will open and close automatically for loading and unloading.
+The shovel to shred sugar beets is completely functional as well.
+"/>
+    <text name="CP_help_page_shovelLoaderBasic_text" text="
+To start a wheel loader helper, you need to set the load and unload positions by clicking the target icon on the HUD.
+The loading position works the same like the one from the loader mode. A blue square will be created around the heap.
+
+The unloading position depends if you want to unload into a trailer or into an unloading station.
+If unloading into the trailer is selected, then the area where the trailer will be parked needs to be selected on the AI Menu.
+The helper will drive to any parked trailer in the area. The direction of the marker has no real meaning.
+If you want to unload into an unloading station, you need to switch the target and then mark the trigger with the unloading position.
+"/>
+    <text name="CP_help_page_shovelLoaderTrigger_text" text="
+Selecting a trigger does look a bit complicated at first, but in reality it is really easy.
+Every building can have more then one trigger so you have to choose the one you want to unload to.
+All available triggers will be shown with an orange cross on the AI Map.
+To select one place the middle of the round marker on the middle of the cross.
+The driection of the arrow tells the helper from which direction he will approach the trigger for unloading.
+Now your selection should look similar to the image.
+"/>
     <!---->
     <!--Input bindings-->
     <!---->
@@ -673,15 +1076,15 @@
     <text name="input_CP_START_STOP_AT_LAST_WAYPOINT" text="CP: Start/stop driver (at last waypoint)"/>
     <text name="input_CP_GENERATE_COURSE" text="CP: Change current selected job"/>
     <text name="input_CP_CHANGE_SELECTED_JOB" text="CP: Change current selected job"/>
-    <text name="input_CP_CHANGE_STARTING_POINT" text="CP: Changes starting point"/>
-    <text name="input_CP_CLEAR_COURSE" text="CP: Clears currently loaded course"/>
-    <text name="input_CP_CHANGE_COURSE_VISIBILITY" text="Show the current course of the vehicle"/>
+    <text name="input_CP_CHANGE_STARTING_POINT" text="CP: Change starting point"/>
+    <text name="input_CP_CLEAR_COURSE" text="CP: Clear currently loaded course"/>
+    <text name="input_CP_CHANGE_COURSE_VISIBILITY" text="CP: Toggle course visibility"/>
     <text name="input_CP_TOGGLE_MOUSE" text="コースプレイ：マウスカーソル ON/OFF"/>
     <text name="input_CP_OPEN_CLOSE_HUD" text="コースプレイ：HUDを開く"/>
-    <text name="input_CP_OPEN_VEHICLE_SETTINGS" text="CP: Opens vehicle settings"/>
-    <text name="input_CP_OPEN_GLOBAL_SETTINGS" text="CP: Opens global settings"/>
+    <text name="input_CP_OPEN_VEHICLE_SETTINGS" text="CP: Open vehicle settings"/>
+    <text name="input_CP_OPEN_GLOBAL_SETTINGS" text="CP: Open global settings"/>
     <text name="input_CP_OPEN_COURSEGENERATOR_SETTINGS" text="CP: Open course generator/job menu"/>
-    <text name="input_CP_OPEN_COURSEMANAGER" text="CP: Opens course manager"/>
+    <text name="input_CP_OPEN_COURSEMANAGER" text="CP: Open course manager"/>
     <text name="input_CP_CALL_GRAIN_CART" text="CP: Toggle unloader for manually driven harvester"/>
     <text name="input_CP_OPEN_INGAME_MENU" text="CP: Open menu"/>
     <!---->

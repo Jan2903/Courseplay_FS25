@@ -1,0 +1,275 @@
+{
+	"totalTranslatableKeys": 601,
+	"languages": {
+		"en": {
+			"name": "English",
+			"translated": 601,
+			"translatedPercent": 100.0,
+			"missing": 0,
+			"missingPercent": 0.0,
+			"sameAsEnglish": 0,
+			"sameAsEnglishPercent": 0.0,
+			"total": 601
+		},
+		"de": {
+			"name": "German",
+			"translated": 601,
+			"translatedPercent": 100.0,
+			"missing": 0,
+			"missingPercent": 0.0,
+			"sameAsEnglish": 0,
+			"sameAsEnglishPercent": 0.0,
+			"total": 601
+		},
+		"jp": {
+			"name": "Japanese",
+			"translated": 195,
+			"translatedPercent": 32.4,
+			"missing": 354,
+			"missingPercent": 58.9,
+			"sameAsEnglish": 52,
+			"sameAsEnglishPercent": 8.7,
+			"total": 601
+		},
+		"pl": {
+			"name": "Polski",
+			"translated": 561,
+			"translatedPercent": 93.3,
+			"missing": 28,
+			"missingPercent": 4.7,
+			"sameAsEnglish": 12,
+			"sameAsEnglishPercent": 2.0,
+			"total": 601
+		},
+		"cz": {
+			"name": "Czech",
+			"translated": 561,
+			"translatedPercent": 93.3,
+			"missing": 28,
+			"missingPercent": 4.7,
+			"sameAsEnglish": 12,
+			"sameAsEnglishPercent": 2.0,
+			"total": 601
+		},
+		"fr": {
+			"name": "French",
+			"translated": 560,
+			"translatedPercent": 93.2,
+			"missing": 27,
+			"missingPercent": 4.5,
+			"sameAsEnglish": 14,
+			"sameAsEnglishPercent": 2.3,
+			"total": 601
+		},
+		"es": {
+			"name": "Spanish",
+			"translated": 559,
+			"translatedPercent": 93.0,
+			"missing": 28,
+			"missingPercent": 4.7,
+			"sameAsEnglish": 14,
+			"sameAsEnglishPercent": 2.3,
+			"total": 601
+		},
+		"ru": {
+			"name": "Russian",
+			"translated": 560,
+			"translatedPercent": 93.2,
+			"missing": 30,
+			"missingPercent": 5.0,
+			"sameAsEnglish": 11,
+			"sameAsEnglishPercent": 1.8,
+			"total": 601
+		},
+		"it": {
+			"name": "Italiano",
+			"translated": 560,
+			"translatedPercent": 93.2,
+			"missing": 29,
+			"missingPercent": 4.8,
+			"sameAsEnglish": 12,
+			"sameAsEnglishPercent": 2.0,
+			"total": 601
+		},
+		"pt": {
+			"name": "Portuguese",
+			"translated": 558,
+			"translatedPercent": 92.8,
+			"missing": 29,
+			"missingPercent": 4.8,
+			"sameAsEnglish": 14,
+			"sameAsEnglishPercent": 2.3,
+			"total": 601
+		},
+		"hu": {
+			"name": "Hungarian",
+			"translated": 504,
+			"translatedPercent": 83.9,
+			"missing": 76,
+			"missingPercent": 12.6,
+			"sameAsEnglish": 21,
+			"sameAsEnglishPercent": 3.5,
+			"total": 601
+		},
+		"nl": {
+			"name": "Dutch",
+			"translated": 182,
+			"translatedPercent": 30.3,
+			"missing": 366,
+			"missingPercent": 60.9,
+			"sameAsEnglish": 53,
+			"sameAsEnglishPercent": 8.8,
+			"total": 601
+		},
+		"cs": {
+			"name": "Chinese Simplified",
+			"translated": 553,
+			"translatedPercent": 92.0,
+			"missing": 38,
+			"missingPercent": 6.3,
+			"sameAsEnglish": 10,
+			"sameAsEnglishPercent": 1.7,
+			"total": 601
+		},
+		"ct": {
+			"name": "Chinese Traditional",
+			"translated": 403,
+			"translatedPercent": 67.1,
+			"missing": 169,
+			"missingPercent": 28.1,
+			"sameAsEnglish": 29,
+			"sameAsEnglishPercent": 4.8,
+			"total": 601
+		},
+		"br": {
+			"name": "Brazilian Portuguese",
+			"translated": 590,
+			"translatedPercent": 98.2,
+			"missing": 5,
+			"missingPercent": 0.8,
+			"sameAsEnglish": 6,
+			"sameAsEnglishPercent": 1.0,
+			"total": 601
+		},
+		"tr": {
+			"name": "Turkish",
+			"translated": 534,
+			"translatedPercent": 88.9,
+			"missing": 54,
+			"missingPercent": 9.0,
+			"sameAsEnglish": 13,
+			"sameAsEnglishPercent": 2.2,
+			"total": 601
+		},
+		"ro": {
+			"name": "Romanian",
+			"translated": 10,
+			"translatedPercent": 1.7,
+			"missing": 512,
+			"missingPercent": 85.2,
+			"sameAsEnglish": 79,
+			"sameAsEnglishPercent": 13.1,
+			"total": 601
+		},
+		"kr": {
+			"name": "Korean",
+			"translated": 545,
+			"translatedPercent": 90.7,
+			"missing": 44,
+			"missingPercent": 7.3,
+			"sameAsEnglish": 12,
+			"sameAsEnglishPercent": 2.0,
+			"total": 601
+		},
+		"ea": {
+			"name": "Spanish LA",
+			"translated": 532,
+			"translatedPercent": 88.5,
+			"missing": 54,
+			"missingPercent": 9.0,
+			"sameAsEnglish": 15,
+			"sameAsEnglishPercent": 2.5,
+			"total": 601
+		},
+		"da": {
+			"name": "Danish",
+			"translated": 380,
+			"translatedPercent": 63.2,
+			"missing": 185,
+			"missingPercent": 30.8,
+			"sameAsEnglish": 36,
+			"sameAsEnglishPercent": 6.0,
+			"total": 601
+		},
+		"fi": {
+			"name": "Finnish",
+			"translated": 9,
+			"translatedPercent": 1.5,
+			"missing": 513,
+			"missingPercent": 85.4,
+			"sameAsEnglish": 79,
+			"sameAsEnglishPercent": 13.1,
+			"total": 601
+		},
+		"no": {
+			"name": "Norwegian",
+			"translated": 10,
+			"translatedPercent": 1.7,
+			"missing": 512,
+			"missingPercent": 85.2,
+			"sameAsEnglish": 79,
+			"sameAsEnglishPercent": 13.1,
+			"total": 601
+		},
+		"sv": {
+			"name": "Swedish",
+			"translated": 556,
+			"translatedPercent": 92.5,
+			"missing": 30,
+			"missingPercent": 5.0,
+			"sameAsEnglish": 15,
+			"sameAsEnglishPercent": 2.5,
+			"total": 601
+		},
+		"fc": {
+			"name": "Canadian French",
+			"translated": 9,
+			"translatedPercent": 1.5,
+			"missing": 513,
+			"missingPercent": 85.4,
+			"sameAsEnglish": 79,
+			"sameAsEnglishPercent": 13.1,
+			"total": 601
+		},
+		"uk": {
+			"name": "Ukrainian",
+			"translated": 562,
+			"translatedPercent": 93.5,
+			"missing": 29,
+			"missingPercent": 4.8,
+			"sameAsEnglish": 10,
+			"sameAsEnglishPercent": 1.7,
+			"total": 601
+		},
+		"vi": {
+			"name": "Vietnamese",
+			"translated": 0,
+			"translatedPercent": 0.0,
+			"missing": 537,
+			"missingPercent": 89.4,
+			"sameAsEnglish": 64,
+			"sameAsEnglishPercent": 10.6,
+			"total": 601
+		},
+		"id": {
+			"name": "Indonesian",
+			"translated": 0,
+			"translatedPercent": 0.0,
+			"missing": 537,
+			"missingPercent": 89.4,
+			"sameAsEnglish": 64,
+			"sameAsEnglishPercent": 10.6,
+			"total": 601
+		}
+	}
+}

@@ -426,7 +426,7 @@
     <text name="CP_global_setting_infoTextHudActive_active_hide_without_message" text="Mesaj varsa aktif"/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_title" text="Oyuncu fare eylemi"/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_tooltip" text="Bir aracın dışında iken bilgi mesajı ekranı için oyuncu fare eylemini etkinleştirir/devre dışı bırakır"/>
-    <text name="CP_global_setting_isHudMoveable_title" text="Hud is moveable"/>
+    <text name="CP_global_setting_isHudMoveable_title" text="HUD is moveable"/>
     <text name="CP_global_setting_isHudMoveable_tooltip" text="Enables/disables the possiblity to move the hud."/>
     <text name="CP_global_setting_isInfoTextHudMoveable_title" text="Info text hud is moveable"/>
     <text name="CP_global_setting_isInfoTextHudMoveable_tooltip" text="Enables/disables the possiblity to move the info text hud."/>
@@ -613,7 +613,16 @@
     <text name="CP_help_page_customField_title" text="Özel Çalışma Alanları"/>
     <text name="CP_help_page_customFieldRecord_text" text=" Özel çalışma alanı oluşturmanın iki yöntemi vardır. İlk yöntem, HUD'un kayıt fonksiyonunu kullanmaktır. İlk olarak, rota kayıt düğmesine basın ve kaydetmek istediğiniz alan sınırında ilerleyin. İşlemi tamamladıktan sonra düğmeye tekrar basın. Kaydetmek isteyip istemediğiniz sorulacaktır. Başlangıç ve bitiş noktalarının üst üste binmemesi gerektiğini unutmayın! "/>
     <text name="CP_help_page_customFieldDone_text" text=" Özel çalışma alanı sınırları YZ menüsünde görüntülenecektir. İsmine tıkladığınızda silme, yeniden adlandırma veya düzenleyici ile düzenleme seçenekleri çıkacaktır. "/>
-    <text name="CP_help_page_customFieldDraw_text" text=" The second option is to draw the custom field on the map of the CP AI menu. To start the drawing, hit they button on the bottom left corner or hit corresponding key. After that a text appears on the top of your screen. Start by clicking the right mouse button for setting the start position. By holding the shift key, the line will be set straight in 90° angles. The next clicks will create lines to the previous click. Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further. You don't need to draw the last line to the start, as it gets generated automatically straight to the start. "/>
+    <text name="CP_help_page_customFieldDraw_text" text="
+The second option is to draw the custom field on the map of the CP AI menu.
+To start the drawing, click the button in the bottom-left corner or press the corresponding key.
+After that a text appears on the top of your screen.
+Start by clicking the right mouse button for setting the start position.
+By holding the shift key, the line will be set straight in 90° angles.
+The next clicks will create lines to the previous click.
+Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further.
+You don't need to draw the last line to the start, as it gets generated automatically straight to the start.
+"/>
     <text name="CP_help_page_multiConvoy_title" text="Çoklu araç ve Konvoy"/>
     <text name="CP_help_page_multitoolBasic_text" text=" Aynı alanda 5 araca kadar birlikte çalışılması mümkündür ('çoklu araç rotası' olarak adlandırılır). Grup içerisindeki aracın konumunu(hattını) HUD üzerinde (sol-orta-sağ) değiştirebilirsiniz. "/>
     <text name="CP_help_page_multitoolFunction_text" text=" Çoklu araç rotası yüklendikten sonra, şoför için konum(hat) seçmeniz gerekecek. Bu hatlar her zaman şu şekilde adlandırılır: sol(2), sol(1), orta, sağ(1), sağ(2). 2 araçlı rotada sol(1) ve sağ(1), 4 araçlı rotada ekstra sol(2) and sağ(2) seçenekleri vardır. 3 veya 5 araçlı rotada ise orta seçeneği de bulunur. Farklı bir hat seçmek, rotayı o araç için güncelleyerek geçerli rotayı gösterir. "/>

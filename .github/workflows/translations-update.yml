@@ -14,9 +14,14 @@ on:
             - "**/translations/**"
             - "**/config/MasterTranslations.xml"
             - "**/config/HelpMenu.xml"
+            - ".github/scripts/update-translations/**"
             - "**/contributors.json" # It's possible to add translators manually here.
     # Allows you to run this workflow manually from the Actions tab
     workflow_dispatch:
+
+# Allows the auto-commit steps to push the updated files.
+permissions:
+    contents: write
 
 
 # The list of jobs this workflow executes
@@ -31,8 +36,6 @@ jobs:
             - name: Checkout repository
               uses: actions/checkout@v3
               with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.event.pull_request.head.ref }}
                   fetch-depth: 0
             - name: Setup python
               uses: actions/setup-python@v4
@@ -51,8 +54,6 @@ jobs:
             - name: Checkout repository
               uses: actions/checkout@v3
               with:
-                  repository: ${{ github.event.pull_request.head.repo.full_name }}
-                  ref: ${{ github.event.pull_request.head.ref }}
                   fetch-depth: 0
             - name: Setup node
               uses: actions/setup-node@v3
@@ -80,8 +81,6 @@ jobs:
           - name: Checkout repository
             uses: actions/checkout@v3
             with:
-                repository: ${{ github.event.pull_request.head.repo.full_name }}
-                ref: ${{ github.event.pull_request.head.ref }}
                 fetch-depth: 0
           #Pulls the translation changes from above.
           - name: Pull changes

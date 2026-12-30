@@ -426,7 +426,7 @@
     <text name="CP_global_setting_infoTextHudActive_active_hide_without_message" text="Activo, pero invisible sin mensaje."/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_title" text="Mouse del Jugador"/>
     <text name="CP_global_setting_infoTextHudPlayerMouseActive_tooltip" text="Habilita/Deshabilita el puntero del Mouse al presionar el botón derecho del mouse fuera de los vehículos, para interactuar con la Ventana de Textos Informativos."/>
-    <text name="CP_global_setting_isHudMoveable_title" text="Hud is moveable"/>
+    <text name="CP_global_setting_isHudMoveable_title" text="HUD is moveable"/>
     <text name="CP_global_setting_isHudMoveable_tooltip" text="Enables/disables the possiblity to move the hud."/>
     <text name="CP_global_setting_isInfoTextHudMoveable_title" text="Info text hud is moveable"/>
     <text name="CP_global_setting_isInfoTextHudMoveable_tooltip" text="Enables/disables the possiblity to move the info text hud."/>
@@ -613,7 +613,16 @@
     <text name="CP_help_page_customField_title" text="Campos Personalizados"/>
     <text name="CP_help_page_customFieldRecord_text" text=" Existen dos maneras de crear un campo personalizado. Primera: Usar la función de grabación del HUD. Inicie la grabación y grabe el borde de su campo. Una vez hecho esto, presione el botón nuevamente y se le preguntará si desea guardarlo. ¡El inicio y el final no deben superponerse! "/>
     <text name="CP_help_page_customFieldDone_text" text=" Los bordes de los campos personalizados se mostrarán en el menú de IA. Al hacer clic en el nombre, tendrá la opción de eliminarlo, cambiarle el nombre o editarlo con el editor. "/>
-    <text name="CP_help_page_customFieldDraw_text" text=" The second option is to draw the custom field on the map of the CP AI menu. To start the drawing, hit they button on the bottom left corner or hit corresponding key. After that a text appears on the top of your screen. Start by clicking the right mouse button for setting the start position. By holding the shift key, the line will be set straight in 90° angles. The next clicks will create lines to the previous click. Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further. You don't need to draw the last line to the start, as it gets generated automatically straight to the start. "/>
+    <text name="CP_help_page_customFieldDraw_text" text="
+The second option is to draw the custom field on the map of the CP AI menu.
+To start the drawing, click the button in the bottom-left corner or press the corresponding key.
+After that a text appears on the top of your screen.
+Start by clicking the right mouse button for setting the start position.
+By holding the shift key, the line will be set straight in 90° angles.
+The next clicks will create lines to the previous click.
+Once you draw a second line, the course will be automatically closed. You can still draw more lines to define the field even further.
+You don't need to draw the last line to the start, as it gets generated automatically straight to the start.
+"/>
     <text name="CP_help_page_multiConvoy_title" text="Multiherramientas y Convoy"/>
     <text name="CP_help_page_multitoolBasic_text" text=" Es posible tener hasta 5 vehículos trabajando juntos en el mismo campo en un grupo (también llamado curso de herramientas múltiples). Puede cambiar la posición (carril) del vehículo en el grupo en el HUD (izquierda-centro-derecha). "/>
     <text name="CP_help_page_multitoolFunction_text" text=" Una vez que se carga un recorrido de múltiples herramientas, deberá seleccionar la posición (carril) para el conductor. Esos carriles siempre tienen el mismo nombre: izquierda(2), izquierda(1), centro, derecha(1), derecha(2). 2 vehículos tienen izquierda(1) y derecha(1), 4 tienen izquierda(2) y derecha(2) también. Con 3 o 5 vehículos, también hay una opción central. Al seleccionar un carril diferente, también se actualiza la pantalla del recorrido para mostrar el recorrido real de ese vehículo. "/>
